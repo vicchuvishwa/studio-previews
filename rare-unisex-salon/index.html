@@ -77,9 +77,24 @@
 
     .brand {
       display: flex;
-      align-items: baseline;
-      gap: 0.6rem;
+      align-items: center;
+      gap: 0.65rem;
       text-decoration: none;
+    }
+
+    .brand-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid rgba(14, 15, 16, 0.14);
+    }
+
+    .brand-text {
+      display: flex;
+      align-items: baseline;
+      gap: 0.55rem;
     }
 
     .brand-word {
@@ -543,8 +558,11 @@
   <header>
     <div class="wrap nav-row">
       <a class="brand" href="#top">
-        <span class="brand-word">RARE</span>
-        <span class="brand-sub">Unisex Salon · HSR</span>
+        <img class="brand-logo" src="assets/logo.png" alt="RARE Unisex Salon logo" width="38" height="38">
+        <span class="brand-text">
+          <span class="brand-word">RARE</span>
+          <span class="brand-sub">Unisex Salon · HSR</span>
+        </span>
       </a>
       <nav class="nav-links" aria-label="Sections">
         <a href="#space">The Space</a>
@@ -827,7 +845,10 @@
 
   <footer>
     <div class="wrap foot-row">
-      <span class="label-xs">RARE Unisex Salon · HSR Layout Sector 2</span>
+      <span class="label-xs" style="display:inline-flex; align-items:center; gap:0.6rem;">
+        <img src="assets/logo.png" alt="" width="24" height="24" style="border-radius:50%; background:#fafafa;">
+        RARE Unisex Salon · HSR Layout Sector 2
+      </span>
       <span class="label-xs">Concept preview · Real salon photos &amp; Google reviews</span>
     </div>
   </footer>

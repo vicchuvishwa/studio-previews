@@ -115,12 +115,29 @@
     }
 
     .script-mark {
-      font-family: var(--font-script);
-      font-size: 1.9rem;
-      line-height: 1;
-      color: var(--neon);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
       text-decoration: none;
-      text-shadow: 0 0 18px rgba(228, 255, 189, 0.45);
+      color: var(--ink-light);
+      font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: -0.01em;
+    }
+
+    .studio-logo {
+      height: 30px;
+      width: auto;
+      display: block;
+      filter: drop-shadow(0 0 10px rgba(228, 255, 189, 0.55));
+    }
+
+    .brand-wordmark {
+      display: none;
+    }
+
+    @media (min-width: 640px) {
+      .brand-wordmark { display: inline; }
     }
 
     .nav-actions {
@@ -528,7 +545,10 @@
     <section class="hero">
       <img class="hero-img" src="assets/studio-1.jpg" alt="Good Move Studio emerald green slatted wall and glowing neon sign in Koramangala">
       <header class="wrap hero-nav">
-        <a class="script-mark" href="#">Good Move Studio</a>
+        <a class="script-mark" href="#">
+          <img class="studio-logo" src="assets/logo.png" alt="Good Move Studio neon logo">
+          <span class="brand-wordmark">Koramangala</span>
+        </a>
         <div class="nav-actions">
           <a class="ig-link" href="https://www.instagram.com/GoodMove_Studios/" target="_blank" rel="noopener noreferrer">@GoodMove_Studios ↗</a>
           <a class="neon-pill" href="#book">Join a Batch</a>
@@ -758,7 +778,10 @@
 
   <footer>
     <div class="wrap foot-flex">
-      <span class="mono">Good Move Studios · Koramangala 4th Block</span>
+      <span class="mono" style="display:inline-flex; align-items:center; gap:0.65rem;">
+        <img src="assets/logo.png" alt="" style="height:22px; width:auto;">
+        Good Move Studios · Koramangala 4th Block
+      </span>
       <span class="mono">Concept redesign · Real studio photos &amp; reviews</span>
     </div>
   </footer>

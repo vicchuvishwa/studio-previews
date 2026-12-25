@@ -34,6 +34,9 @@
       transition: border-color 0.2s ease, transform 0.2s ease;
     }
     a:hover { border-color: #f4f2ec; transform: translateY(-2px); }
+    .item-left { display: flex; align-items: center; gap: 0.9rem; }
+    .hub-logo { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+    .hub-logo-wide { height: 28px; width: auto; flex-shrink: 0; filter: drop-shadow(0 0 8px rgba(228,255,189,0.35)); }
     strong { display: block; font-size: 1.08rem; }
     span { font-size: 0.86rem; color: #a7a39b; }
   </style>
@@ -44,15 +47,24 @@
     <p>Mobile-first custom redesign concepts for Bengaluru businesses.</p>
     <div class="list">
       <a href="rare-unisex-salon/">
-        <div><strong>RARE Unisex Salon</strong><span>4.9★ · 250 reviews · 24th Main, HSR Layout</span></div>
+        <div class="item-left">
+          <img class="hub-logo" src="rare-unisex-salon/assets/logo.png" alt="RARE logo">
+          <div><strong>RARE Unisex Salon</strong><span>4.9★ · 250 reviews · 24th Main, HSR Layout</span></div>
+        </div>
         <span>Open →</span>
       </a>
       <a href="dr-pallavis-dental-care/">
-        <div><strong>Dr. Pallavi's Dental Care</strong><span>5.0★ · 214 reviews · HAL 2nd Stage, Indiranagar</span></div>
+        <div class="item-left">
+          <img class="hub-logo" src="dr-pallavis-dental-care/assets/logo.png" alt="Dr. Pallavi's Dental Care logo">
+          <div><strong>Dr. Pallavi's Dental Care</strong><span>5.0★ · 214 reviews · HAL 2nd Stage, Indiranagar</span></div>
+        </div>
         <span>Open →</span>
       </a>
       <a href="good-move-studios/">
-        <div><strong>Good Move Studios</strong><span>4.9★ · 376 reviews · 80 Feet Rd, Koramangala</span></div>
+        <div class="item-left">
+          <img class="hub-logo-wide" src="good-move-studios/assets/logo.png" alt="Good Move Studio logo">
+          <div><strong>Good Move Studios</strong><span>4.9★ · 376 reviews · 80 Feet Rd, Koramangala</span></div>
+        </div>
         <span>Open →</span>
       </a>
     </div>

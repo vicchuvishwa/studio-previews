@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AURUM Fitness — 2-Floor Performance Club · Koramangala 4th Block</title>
+  <meta name="description" content="4.6-star (153 reviews) 2-floor gym on 80 Feet Rd, Koramangala 4th Block, Bengaluru. Jerai Fitness & SHUA equipment, posing room, steam & shower, and personal trainers Ali, Shahin & Pavan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Industrial matte-obsidian + amber LED lighting language sampled directly from Aurum's real gym floor (equipment.jpg). */
+    :root {
+      --bg: #0b0b0c;
+      --panel: #141416;
+      --amber: #f2a434;
+      --amber-soft: #ffcb77;
+      --terracotta: #b8603a;
+      --ink: #f5f3ef;
+      --muted: #a6a29a;
+      --line: rgba(245, 243, 239, 0.14);
+      --font-display: 'Anton', Impact, system-ui, sans-serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.55;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
+
+    .wrap { width: min(100% - 2rem, 1240px); margin-inline: auto; }
+    .mono { font-family: var(--font-mono); font-size: 0.76rem; letter-spacing: 0.1em; text-transform: uppercase; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(11, 11, 12, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 0.85rem; }
+
+    /* Clean gold barbell-bar lockup inspired by Aurum's literal illuminated bar wall sign */
+    .aurum-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      text-decoration: none;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      font-size: 1.1rem;
+    }
+    .aurum-mark svg { color: var(--amber); }
+
+    .nav-links { display: none; gap: 1.7rem; font-size: 0.86rem; color: var(--muted); }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { color: var(--amber); }
+    @media (min-width: 820px) { .nav-links { display: flex; } }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 40px;
+      padding: 0.45rem 1.15rem;
+      background: var(--amber);
+      color: #0b0b0c;
+      text-decoration: none;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    /* Full-bleed Gym Hero */
+    .hero {
+      position: relative;
+      min-block-size: min(92svh, 780px);
+      display: grid;
+      align-items: end;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 48%;
+      filter: contrast(1.06);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(11, 11, 12, 0.92) 0%, rgba(11, 11, 12, 0.52) 55%, rgba(11, 11, 12, 0.25) 100%),
+        linear-gradient(0deg, rgba(11, 11, 12, 0.96) 0%, rgba(11, 11, 12, 0.12) 55%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      padding-block: 3rem clamp(2.5rem, 5vw, 4rem);
+      max-width: 780px;
+    }
+
+    .hero-inner h1 {
+      margin: 0.65rem 0 0;
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(3rem, 1.5rem + 5.5vw, 6.4rem);
+      line-height: 0.94;
+      letter-spacing: 0.01em;
+      text-transform: uppercase;
+    }
+    .hero-inner h1 span { color: var(--amber); }
+
+    .hero-lead {
+      margin: 1.25rem 0 1.85rem;
+      color: #ddd9d2;
+      max-width: 50ch;
+      font-size: 1.04rem;
+    }
+
+    .btn-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-block-size: 50px;
+      padding: 0.75rem 1.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+    }
+    .btn-amber { background: var(--amber); color: #0b0b0c; }
+    .btn-amber:hover { background: var(--amber-soft); }
+    .btn-line { border-color: rgba(245,243,239,0.45); color: var(--ink); background: rgba(11,11,12,0.5); }
+    .btn-line:hover { border-color: var(--amber); color: var(--amber); }
+
+    /* Spec Strip */
+    .spec-strip { border-bottom: 1px solid var(--line); background: var(--panel); }
+    .spec-grid { display: grid; grid-template-columns: repeat(2, 1fr); }
+    @media (min-width: 780px) { .spec-grid { grid-template-columns: repeat(4, 1fr); } }
+    .spec-item { padding: 1.4rem 1.15rem; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .spec-item strong { display: block; font-family: var(--font-display); font-size: 2rem; line-height: 1; color: var(--amber); letter-spacing: 0.02em; }
+    .spec-item span { display: block; margin-top: 0.3rem; font-size: 0.82rem; color: var(--muted); }
+
+    /* Amenities & Floor */
+    .section { padding-block: clamp(3.5rem, 6vw, 5.25rem); border-bottom: 1px solid var(--line); }
+    .sec-title { margin: 0.45rem 0 0; font-family: var(--font-display); font-weight: 400; font-size: clamp(2.2rem, 1.4rem + 2.8vw, 3.6rem); line-height: 0.96; text-transform: uppercase; }
+
+    .floor-split { display: grid; gap: 2rem; align-items: center; margin-top: 2rem; }
+    @media (min-width: 880px) { .floor-split { grid-template-columns: 0.92fr 1.08fr; } }
+
+    .floor-photo { margin: 0; border: 1px solid var(--line); overflow: hidden; background: var(--panel); }
+    .floor-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 45%; }
+
+    .features-list { display: grid; gap: 0; border-top: 1px solid var(--line); }
+    .feat-row {
+      display: grid;
+      grid-template-columns: 2.5rem 1fr;
+      gap: 0.75rem;
+      padding-block: 1.1rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .feat-row .mono { color: var(--amber); padding-top: 0.15rem; }
+    .feat-row strong { display: block; font-size: 1.02rem; }
+    .feat-row p { margin: 0.2rem 0 0; color: var(--muted); font-size: 0.9rem; }
+
+    /* Trainers */
+    .trainers-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.1rem; margin-top: 2rem; }
+    .tr-card { background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--amber); padding: 1.65rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1.1rem; }
+    .tr-card h3 { margin: 0.35rem 0 0.4rem; font-family: var(--font-display); font-size: 2rem; font-weight: 400; letter-spacing: 0.02em; text-transform: uppercase; }
+    .tr-card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+
+    /* Reviews */
+    .rev-grid { display: grid; gap: 1.15rem; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); margin-top: 2rem; }
+    .rev-card { background: var(--panel); border: 1px solid var(--line); padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; }
+    .rev-card blockquote { margin: 0.55rem 0 0; font-size: 0.96rem; line-height: 1.55; color: #e8e4dd; }
+    .rev-foot { display: flex; justify-content: space-between; font-size: 0.84rem; color: var(--muted); padding-top: 0.75rem; border-top: 1px solid var(--line); }
+    .rev-foot strong { color: var(--amber); }
+
+    /* Trial Pass Form */
+    .book-grid { display: grid; gap: 2.25rem; }
+    @media (min-width: 880px) { .book-grid { grid-template-columns: 0.95fr 1.05fr; align-items: start; } }
+    .info dl { margin: 1.5rem 0; display: grid; gap: 1rem; }
+    .info dt { color: var(--amber); }
+    .info dd { margin: 0.2rem 0 0; font-size: 0.98rem; }
+
+    .trial-box { background: var(--panel); border: 1px solid rgba(242, 164, 52, 0.35); padding: clamp(1.5rem, 3vw, 2.25rem); }
+    .trial-box h3 { margin: 0 0 0.35rem; font-family: var(--font-display); font-size: 2rem; font-weight: 400; text-transform: uppercase; letter-spacing: 0.02em; }
+    .field { margin-bottom: 1.15rem; }
+    .field label { display: block; margin-bottom: 0.3rem; color: var(--muted); }
+    .field input, .field select {
+      width: 100%; font: inherit; font-size: max(1rem, 1em); min-block-size: 48px; padding: 0.65rem 0.85rem;
+      background: var(--bg); color: var(--ink); border: 1px solid rgba(245,243,239,0.28);
+    }
+    .field input:user-invalid, .field input.user-invalid-fallback { border-color: #ff7b7b; }
+    .err { display: none; color: #ff9c9c; font-size: 0.82rem; margin-top: 0.25rem; }
+    .field input:user-invalid + .err, .field input.user-invalid-fallback + .err { display: block; }
+
+    footer { padding-block: 1.5rem 2rem; font-size: 0.82rem; color: var(--muted); }
+    .foot-flex { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-row">
+      <a class="aurum-mark" href="#top" aria-label="AURUM Fitness Koramangala">
+        <svg width="26" height="16" viewBox="0 0 26 16" fill="currentColor" aria-hidden="true">
+          <rect x="0" y="3" width="3" height="10"/><rect x="4" y="1" width="3" height="14"/>
+          <rect x="7" y="6.8" width="12" height="2.4"/>
+          <rect x="19" y="1" width="3" height="14"/><rect x="23" y="3" width="3" height="10"/>
+        </svg>
+        <span>AURUM</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#club">The Club</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#trial">Free Tour</a>
+      </nav>
+      <a class="nav-cta" href="#trial">Book Visit</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-bg" src="assets/equipment.jpg" alt="Aurum Fitness Koramangala strength floor with Jerai Fitness machines and warm amber LED lighting">
+      <div class="wrap hero-inner">
+        <span class="mono" style="color:var(--amber);">★ 4.6 · 153 Reviews · 80 Feet Rd, Koramangala 4th Block</span>
+        <h1>Two floors built for <span>serious</span> training.</h1>
+        <p class="hero-lead">
+          Above Kotak Mahindra Bank in S.T. Bed. Jerai Fitness &amp; SHUA machines, uncrowded strength floor, dedicated posing room, steam &amp; showers — led by trainers praised across Koramangala.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-amber" href="#trial">Book a Gym Tour</a>
+          <a class="btn btn-line" href="tel:+918147475647">Call 081474 75647</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="spec-strip" aria-label="Club specifications">
+      <div class="wrap spec-grid">
+        <div class="spec-item"><strong>2 Floors</strong><span>Strength, cardio &amp; CrossFit zones</span></div>
+        <div class="spec-item"><strong>38+</strong><span>Reviews praising trainers</span></div>
+        <div class="spec-item"><strong>5:30 AM</strong><span>Mon–Sat till 10:30 PM · Sun 7–7</span></div>
+        <div class="spec-item"><strong>Steam</strong><span>Posing room &amp; shower facilities</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="club">
+      <div class="wrap">
+        <span class="mono" style="color:var(--amber);">01 / Facility</span>
+        <h2 class="sec-title">Zero clutter. Premium iron.</h2>
+        <div class="floor-split">
+          <figure class="floor-photo">
+            <img src="assets/dumbbells.jpg" alt="Aurum Fitness dumbbell racks and geometric LED ceiling lighting">
+          </figure>
+          <div class="features-list">
+            <div class="feat-row"><span class="mono">01</span><div><strong>Jerai Fitness &amp; SHUA Equipment</strong><p>Squat racks, deadlift platform, bench presses, full dumbbell runs, barbells &amp; cardio machines.</p></div></div>
+            <div class="feat-row"><span class="mono">02</span><div><strong>Dedicated Posing Room</strong><p>Focused lighting &amp; mirrors built to track physique progress clearly.</p></div></div>
+            <div class="feat-row"><span class="mono">03</span><div><strong>Steam &amp; Shower Suites</strong><p>Recover cleanly before work or straight after evening strength sessions.</p></div></div>
+            <div class="feat-row"><span class="mono">04</span><div><strong>Uncrowded &amp; Accessible</strong><p>Wheelchair-accessible car park &amp; entrance, clean floors, opened Feb 2023.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="trainers" style="background:var(--panel);">
+      <div class="wrap">
+        <span class="mono" style="color:var(--amber);">02 / Coaching · 20 PT Mentions</span>
+        <h2 class="sec-title">Coaches people stay a year with.</h2>
+        <div class="trainers-grid">
+          <article class="tr-card">
+            <div>
+              <span class="mono" style="color:var(--muted);">Personal Trainer</span>
+              <h3>Ali</h3>
+              <p>Praised for year-long client consistency, beginner-friendly strength progression, form precision, and fresh non-repetitive programming.</p>
+            </div>
+            <button type="button" class="btn btn-line" style="align-self:flex-start;" data-tr="Personal Training with Ali">Train with Ali →</button>
+          </article>
+          <article class="tr-card">
+            <div>
+              <span class="mono" style="color:var(--muted);">Personal Trainer</span>
+              <h3>Shahin</h3>
+              <p>Highlighted for clear exercise explanations, smart pushing past comfort zones, and focused, enjoyable training sessions.</p>
+            </div>
+            <button type="button" class="btn btn-line" style="align-self:flex-start;" data-tr="Personal Training with Shahin">Train with Shahin →</button>
+          </article>
+          <article class="tr-card">
+            <div>
+              <span class="mono" style="color:var(--muted);">Personal Trainer</span>
+              <h3>Pavan</h3>
+              <p>Known for upbeat energy, professional dedication, and making tough workouts feel motivating instead of a chore.</p>
+            </div>
+            <button type="button" class="btn btn-line" style="align-self:flex-start;" data-tr="Personal Training with Pavan">Train with Pavan →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="wrap">
+        <span class="mono" style="color:var(--amber);">03 / Member Reviews · 4.6 ★ (153)</span>
+        <h2 class="sec-title">Real Koramangala results.</h2>
+        <div class="rev-grid">
+          <article class="rev-card">
+            <div>
+              <span class="mono" style="color:var(--muted);">3 months ago · Personal Training</span>
+              <blockquote>“The gym has a spacious, premium ambience, excellent equipment and is very well maintained. Special mention to my personal trainer, Shahin... explains each exercise and its form with great clarity.”</blockquote>
+            </div>
+            <div class="rev-foot"><strong>Nethra Venkatesan</strong><span>★★★★★</span></div>
+          </article>
+          <article class="rev-card">
+            <div>
+              <span class="mono" style="color:var(--muted);">3 months ago · 1 Year Member</span>
+              <blockquote>“I've been training with Ali at Aurum Fitness Club for almost a year now... well maintained, top-notch equipment, and never feels crowded. Great changes in physique and daily energy.”</blockquote>
+            </div>
+            <div class="rev-foot"><strong>Shantanu Nagras</strong><span>★★★★★</span></div>
+          </article>
+          <article class="rev-card">
+            <div>
+              <span class="mono" style="color:var(--muted);">3 months ago · Google Maps</span>
+              <blockquote>“He really understands your goals and pushes you in the right way without overdoing it. Pays attention to form, technique, and progress, and keeps changing things up.”</blockquote>
+            </div>
+            <div class="rev-foot"><strong>tharun harold</strong><span>★★★★★</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="trial" style="border-bottom:0;">
+      <div class="wrap book-grid">
+        <div class="info">
+          <span class="mono" style="color:var(--amber);">04 / Location &amp; Hours</span>
+          <h2 class="sec-title">80 Feet Rd, Koramangala.</h2>
+          <dl>
+            <div><dt class="mono">Address</dt><dd>13, 80 Feet Rd, above Kotak Mahindra Bank, S.T. Bed, 4th Block, Koramangala, Bengaluru 560034</dd></div>
+            <div><dt class="mono">Hours</dt><dd>Mon–Sat: 5:30 AM – 10:30 PM<br>Sunday: 7:00 AM – 7:00 PM</dd></div>
+            <div><dt class="mono">Direct &amp; Social</dt><dd><a href="tel:+918147475647">+91 81474 75647</a> · <a href="mailto:koramangala@aurum.com">koramangala@aurum.com</a> · <a href="https://www.instagram.com/aurum.community/" target="_blank" rel="noopener noreferrer">@aurum.community ↗</a></dd></div>
+          </dl>
+          <a class="btn btn-line" href="https://www.google.com/maps/place/Aurum+Fitness+Kormangala/@12.9331557,77.6310427,895m/data=!3m1!1e3!4m15!1m8!3m7!1s0x3bae15035e0d424f:0xe70233c9a9f95cab!2sAurum+Fitness+Kormangala!8m2!3d12.9332342!4d77.6311246!10e1!16s%2Fg%2F11tmyrbhjx" target="_blank" rel="noopener noreferrer">Open Google Maps ↗</a>
+        </div>
+
+        <form class="trial-box" id="a-form" novalidate>
+          <h3>Request a Tour / Membership Quote</h3>
+          <p style="margin:0 0 1.25rem; color:var(--muted); font-size:0.9rem;">Opens WhatsApp directly to Aurum Koramangala (+91 81474 75647).</p>
+          <div class="field">
+            <label for="a-name" class="mono">Your Name *</label>
+            <input type="text" id="a-name" required minlength="2" autocomplete="name">
+            <div class="err">Please enter your name.</div>
+          </div>
+          <div class="field">
+            <label for="a-goal" class="mono">Interested In</label>
+            <select id="a-goal">
+              <option>General Gym Membership</option>
+              <option>Personal Training with Ali</option>
+              <option>Personal Training with Shahin</option>
+              <option>Personal Training with Pavan</option>
+              <option>Gym Tour / Day Pass</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-amber" style="width:100%;">Message Club on WhatsApp →</button>
+          <p id="a-status" role="status" aria-live="polite" style="margin:0.65rem 0 0; font-size:0.84rem; color:var(--muted);"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-flex">
+      <span class="mono">AURUM Fitness · Koramangala 4th Block</span>
+      <span class="mono">Concept landing page · Real club photos &amp; reviews</span>
+    </div>
+  </footer>
+
+  <script>
+    const gEl = document.getElementById('a-goal');
+    document.querySelectorAll('[data-tr]').forEach(b => {
+      b.addEventListener('click', () => {
+        gEl.value = b.dataset.tr;
+        document.getElementById('trial').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        document.getElementById('a-name').focus({ preventScroll: true });
+      });
+    });
+    const form = document.getElementById('a-form');
+    const nIn = document.getElementById('a-name');
+    const st = document.getElementById('a-status');
+    nIn.addEventListener('blur', () => { if (!CSS.supports('selector(:user-invalid)')) nIn.classList.toggle('user-invalid-fallback', !nIn.validity.valid); });
+    nIn.addEventListener('input', () => { if (nIn.validity.valid) nIn.classList.remove('user-invalid-fallback'); });
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      if (!nIn.validity.valid) { nIn.classList.add('user-invalid-fallback'); nIn.focus(); st.textContent = 'Enter your name first.'; return; }
+      const txt = `Hi Aurum Fitness Koramangala! I'm ${nIn.value.trim()}. I'd like info about *${gEl.value}*.`;
+      st.textContent = 'Opening WhatsApp...';
+      window.open(`https://wa.me/918147475647?text=${encodeURIComponent(txt)}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>

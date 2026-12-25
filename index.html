@@ -9,24 +9,25 @@
     body {
       margin: 0;
       min-height: 100svh;
-      background: #111110;
+      background: #10100f;
       color: #f4f2ec;
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       display: grid;
       place-items: center;
-      padding: 2rem 1rem;
+      padding: 2.5rem 1rem;
     }
-    main { width: min(100%, 720px); }
-    h1 { margin: 0 0 0.5rem; font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -0.02em; }
-    p { margin: 0 0 2rem; color: #a7a39b; }
-    .list { display: grid; gap: 0.9rem; }
+    main { width: min(100%, 760px); }
+    h1 { margin: 0 0 0.45rem; font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -0.02em; }
+    p { margin: 0 0 1.75rem; color: #a7a39b; }
+    h2 { margin: 1.75rem 0 0.7rem; font-size: 0.76rem; letter-spacing: 0.14em; text-transform: uppercase; color: #8c8880; }
+    .list { display: grid; gap: 0.85rem; }
     a {
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 1rem;
-      padding: 1.25rem 1.4rem;
-      background: #1b1b19;
+      padding: 1.15rem 1.35rem;
+      background: #1a1a18;
       border: 1px solid rgba(255,255,255,0.12);
       border-radius: 12px;
       color: inherit;
@@ -34,38 +35,66 @@
       transition: border-color 0.2s ease, transform 0.2s ease;
     }
     a:hover { border-color: #f4f2ec; transform: translateY(-2px); }
-    .item-left { display: flex; align-items: center; gap: 0.9rem; }
+    .item-left { display: flex; align-items: center; gap: 0.9rem; min-width: 0; }
     .hub-logo { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
-    .hub-logo-wide { height: 28px; width: auto; flex-shrink: 0; filter: drop-shadow(0 0 8px rgba(228,255,189,0.35)); }
-    strong { display: block; font-size: 1.08rem; }
-    span { font-size: 0.86rem; color: #a7a39b; }
+    .hub-logo-wide { height: 28px; width: auto; max-width: 96px; flex-shrink: 0; object-fit: contain; }
+    strong { display: block; font-size: 1.05rem; }
+    span { font-size: 0.84rem; color: #a7a39b; }
+    .arrow { white-space: nowrap; }
   </style>
 </head>
 <body>
   <main>
     <h1>Client Preview Sites</h1>
-    <p>Mobile-first custom redesign concepts for Bengaluru businesses.</p>
+    <p>Custom mobile-first concepts built with real photos, logos &amp; Google reviews.</p>
+
+    <h2>Round 2</h2>
+    <div class="list">
+      <a href="hair-address-salon/">
+        <div class="item-left">
+          <img class="hub-logo-wide" src="hair-address-salon/assets/logo.png" alt="Hair Address HA logo">
+          <div><strong>Hair Address Unisex Salon</strong><span>4.9★ · 608 reviews · 6th Block, Koramangala</span></div>
+        </div>
+        <span class="arrow">Open →</span>
+      </a>
+      <a href="the-faith-cafe/">
+        <div class="item-left">
+          <img class="hub-logo" src="the-faith-cafe/assets/logo.png" alt="The Faith Cafe logo">
+          <div><strong>The Faith Cafe &amp; Roasters</strong><span>4.5★ · 857 reviews · Sector 4, HSR Layout</span></div>
+        </div>
+        <span class="arrow">Open →</span>
+      </a>
+      <a href="aurum-fitness/">
+        <div class="item-left">
+          <span class="hub-logo" style="display:grid;place-items:center;background:#0b0b0c;border:1px solid #f2a434;color:#f2a434;font-weight:800;font-size:0.8rem;">AU</span>
+          <div><strong>AURUM Fitness</strong><span>4.6★ · 153 reviews · 80 Feet Rd, Koramangala</span></div>
+        </div>
+        <span class="arrow">Open →</span>
+      </a>
+    </div>
+
+    <h2>Round 1</h2>
     <div class="list">
       <a href="rare-unisex-salon/">
         <div class="item-left">
           <img class="hub-logo" src="rare-unisex-salon/assets/logo.png" alt="RARE logo">
           <div><strong>RARE Unisex Salon</strong><span>4.9★ · 250 reviews · 24th Main, HSR Layout</span></div>
         </div>
-        <span>Open →</span>
+        <span class="arrow">Open →</span>
       </a>
       <a href="dr-pallavis-dental-care/">
         <div class="item-left">
           <img class="hub-logo" src="dr-pallavis-dental-care/assets/logo.png" alt="Dr. Pallavi's Dental Care logo">
           <div><strong>Dr. Pallavi's Dental Care</strong><span>5.0★ · 214 reviews · HAL 2nd Stage, Indiranagar</span></div>
         </div>
-        <span>Open →</span>
+        <span class="arrow">Open →</span>
       </a>
       <a href="good-move-studios/">
         <div class="item-left">
-          <img class="hub-logo-wide" src="good-move-studios/assets/logo.png" alt="Good Move Studio logo">
+          <img class="hub-logo-wide" src="good-move-studios/assets/logo.png" alt="Good Move Studio logo" style="filter:drop-shadow(0 0 8px rgba(228,255,189,0.35));">
           <div><strong>Good Move Studios</strong><span>4.9★ · 376 reviews · 80 Feet Rd, Koramangala</span></div>
         </div>
-        <span>Open →</span>
+        <span class="arrow">Open →</span>
       </a>
     </div>
   </main>

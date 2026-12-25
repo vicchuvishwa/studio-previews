@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hair Address Unisex Salon — 6th Block, Koramangala</title>
+  <meta name="description" content="4.9-star (608 reviews) Hair Address Unisex Salon in 6th Block, Koramangala, Bengaluru. Haircuts, hair colour, hair spa, botox, facials & bridal care. Book on WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Sampled directly from Hair Address's real interior (white marble, warm walnut mirrors, dark frosted frames)
+       and original dark-brown/champagne-gold HA signboard. */
+    :root {
+      --marble: #f6f4f0;
+      --marble-soft: #ece8e1;
+      --espresso: #1c1612;
+      --walnut: #7c583a;
+      --gold: #d5c195;
+      --ink: #1e1814;
+      --muted: #5c534a;
+      --line: rgba(30, 24, 20, 0.12);
+      --danger: #a61b1b;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 78px; }
+
+    body {
+      margin: 0;
+      background: var(--marble);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.55;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+    .wrap { width: min(100% - 2rem, 1240px); margin-inline: auto; }
+
+    .kicker {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--walnut);
+    }
+
+    /* Espresso sticky header so the original gold-and-white HA monogram pops razor-sharp */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(28, 22, 18, 0.96);
+      color: #f8f5ef;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(213, 193, 149, 0.22);
+    }
+
+    .nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding-block: 0.72rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      text-decoration: none;
+    }
+
+    .brand img {
+      height: 36px;
+      width: auto;
+      display: block;
+    }
+
+    .brand-copy strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    .brand-copy small {
+      display: block;
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: none;
+      gap: 1.65rem;
+      font-size: 0.88rem;
+      color: rgba(248, 245, 239, 0.78);
+    }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { color: var(--gold); }
+    @media (min-width: 820px) { .nav-links { display: flex; } }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 40px;
+      padding: 0.45rem 1.15rem;
+      background: var(--gold);
+      color: var(--espresso);
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* Split Editorial Hero (Marble copy left + Walnut-framed photo collage right) */
+    .hero {
+      padding-block: clamp(2.25rem, 5vw, 4rem) clamp(2.75rem, 5vw, 4.25rem);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: 2.25rem;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .hero-grid { grid-template-columns: 1.02fr 0.98fr; }
+    }
+
+    .pill-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.38rem 0.9rem;
+      border-radius: 999px;
+      background: var(--espresso);
+      color: var(--gold);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: clamp(2.7rem, 1.5rem + 3.8vw, 4.9rem);
+      line-height: 0.98;
+      letter-spacing: -0.02em;
+      text-wrap: balance;
+    }
+
+    .hero h1 em { font-style: italic; color: var(--walnut); font-weight: 500; }
+
+    .hero-lead {
+      margin: 1.25rem 0 1.75rem;
+      color: var(--muted);
+      font-size: 1.02rem;
+      max-width: 48ch;
+    }
+
+    .btn-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-block-size: 48px;
+      padding: 0.7rem 1.4rem;
+      border-radius: 999px;
+      font: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+    }
+
+    .btn-dark { background: var(--espresso); color: var(--gold); }
+    .btn-dark:hover { background: var(--walnut); color: #fff; }
+    .btn-outline { border-color: var(--espresso); color: var(--espresso); background: transparent; }
+    .btn-outline:hover { background: var(--espresso); color: #fff; }
+
+    .stats-inline {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .stats-inline strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: clamp(1.7rem, 1.3rem + 1vw, 2.3rem);
+      line-height: 1;
+      color: var(--espresso);
+    }
+
+    .stats-inline span { font-size: 0.8rem; color: var(--muted); }
+
+    /* Dual real-photo frame */
+    .photo-duo {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 0.9rem;
+    }
+
+    .photo-duo figure {
+      margin: 0;
+      border-radius: 16px;
+      overflow: hidden;
+      background: var(--marble-soft);
+      border: 1px solid var(--line);
+    }
+
+    .photo-duo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      aspect-ratio: 3 / 4;
+    }
+
+    .photo-duo figure:first-child img { object-position: center 50%; }
+    .photo-duo figure:last-child img { object-position: center 20%; }
+
+    /* Services & Real Poster Rates */
+    .section { padding-block: clamp(3.5rem, 6vw, 5.25rem); border-bottom: 1px solid var(--line); }
+    .section-soft { background: var(--marble-soft); }
+
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .sec-head h2 {
+      margin: 0.4rem 0 0;
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: clamp(2.1rem, 1.35rem + 2.6vw, 3.35rem);
+      line-height: 1.02;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .menu-card {
+      background: #fffdf9;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .menu-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
+    }
+
+    .menu-card h3 { margin: 0; font-size: 1.06rem; }
+    .price-tag { font-weight: 700; color: var(--walnut); white-space: nowrap; font-size: 0.96rem; }
+    .menu-card p { margin: 0.35rem 0 0; font-size: 0.89rem; color: var(--muted); }
+
+    .pick-btn {
+      align-self: flex-start;
+      background: none;
+      border: 0;
+      border-bottom: 1.5px solid var(--espresso);
+      padding: 0.2rem 0;
+      font: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Stylists Spotlight */
+    .stylists {
+      display: grid;
+      gap: 1.25rem;
+    }
+    @media (min-width: 780px) { .stylists { grid-template-columns: 1fr 1fr; } }
+
+    .stylist-card {
+      background: var(--espresso);
+      color: #f8f5ef;
+      border-radius: 16px;
+      padding: 1.9rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .stylist-card h3 {
+      margin: 0.3rem 0 0.4rem;
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--gold);
+    }
+
+    .stylist-card p { margin: 0; color: rgba(248, 245, 239, 0.82); font-size: 0.95rem; }
+
+    /* Verbatim Reviews */
+    .rev-grid {
+      display: grid;
+      gap: 1.15rem;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    .rev-card {
+      background: #fffdf9;
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--walnut);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .rev-card blockquote {
+      margin: 0.5rem 0 0;
+      font-family: var(--font-serif);
+      font-size: 1.22rem;
+      line-height: 1.38;
+    }
+
+    .rev-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.35rem 0.75rem;
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+    .rev-foot strong { color: var(--ink); }
+
+    /* Booking */
+    .book-grid { display: grid; gap: 2.25rem; }
+    @media (min-width: 880px) { .book-grid { grid-template-columns: 0.95fr 1.05fr; align-items: start; } }
+
+    .book-info dl { margin: 1.25rem 0; display: grid; gap: 1rem; }
+    .book-info dt { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--walnut); }
+    .book-info dd { margin: 0.2rem 0 0; font-size: 0.98rem; }
+
+    .book-box {
+      background: var(--espresso);
+      color: #f8f5ef;
+      border-radius: 18px;
+      padding: clamp(1.5rem, 3vw, 2.25rem);
+    }
+
+    .book-box h3 { margin: 0 0 0.35rem; font-family: var(--font-serif); font-size: 2rem; color: var(--gold); }
+    .field { margin-bottom: 1.15rem; }
+    .field label { display: block; font-size: 0.84rem; font-weight: 600; margin-bottom: 0.3rem; color: rgba(248, 245, 239, 0.85); }
+    .field input, .field select {
+      width: 100%;
+      font: inherit;
+      font-size: max(1rem, 1em);
+      min-block-size: 48px;
+      padding: 0.65rem 0.85rem;
+      border-radius: 10px;
+      border: 1px solid rgba(213, 193, 149, 0.4);
+      background: #271f1a;
+      color: #f8f5ef;
+    }
+    .field input:user-invalid, .field input.user-invalid-fallback { border-color: #ff8b8b; }
+    .err { display: none; color: #ff9c9c; font-size: 0.82rem; margin-top: 0.25rem; }
+    .field input:user-invalid + .err, .field input.user-invalid-fallback + .err { display: block; }
+
+    .btn-gold { width: 100%; background: var(--gold); color: var(--espresso); }
+    .btn-gold:hover { background: #e8d8b2; }
+
+    footer {
+      background: var(--espresso);
+      color: rgba(248, 245, 239, 0.72);
+      padding-block: 1.5rem 2rem;
+      font-size: 0.84rem;
+    }
+    .foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; }
+    @media (max-width: 520px) { .brand-copy small { display: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-row">
+      <a class="brand" href="#top">
+        <img src="assets/logo.png" alt="Hair Address original HA logo">
+        <span class="brand-copy">
+          <strong>Hair Address</strong>
+          <small>Unisex Salon · Koramangala</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#services">Services</a>
+        <a href="#team">Stylists</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#book">Visit</a>
+      </nav>
+      <a class="nav-cta" href="#book">Book Slot</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="pill-live" id="ha-live">● 6th Block Koramangala · Open 8:30 AM – 9 PM</span>
+          <h1>Refined cuts &amp; care at <em>Koramangala's</em> favourite address.</h1>
+          <p class="hero-lead">
+            Marble-bright unisex studio on 17th C Main Road known for reel-accurate layer cuts, hair colour, relaxing head massages, and genuinely warm stylists — rated <strong>4.9 ★ across 608 reviews</strong>.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-dark" href="#book">Book on WhatsApp</a>
+            <a class="btn btn-outline" href="tel:+918095658882">Call 080956 58882</a>
+          </div>
+          <div class="stats-inline">
+            <div><strong>4.9 ★</strong><span>608 Google reviews</span></div>
+            <div><strong>585</strong><span>5-star experiences</span></div>
+            <div><strong>₹290+</strong><span>Head massage</span></div>
+          </div>
+        </div>
+
+        <div class="photo-duo" aria-label="Real photos of Hair Address Unisex Salon Koramangala">
+          <figure>
+            <img src="assets/interior.jpg" alt="Hair Address white marble wall, round walnut mirror and frosted glass styling suite">
+          </figure>
+          <figure>
+            <img src="assets/haircut-1.jpg" alt="Layered haircut finish styled at Hair Address Unisex Salon Koramangala">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="services">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="kicker">01 / Services &amp; Specials</span>
+            <h2>Hair, skin &amp; grooming.</h2>
+          </div>
+          <p style="margin:0; max-width:40ch; color:var(--muted); font-size:0.94rem;">Starting prices from the salon's Koramangala listings &amp; in-store poster. Tap any service to confirm today's rate on WhatsApp.</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div>
+              <div class="menu-card-top"><h3>Layer Cut &amp; Styling</h3><span class="price-tag">Ask rate</span></div>
+              <p>Length-preserving cuts matched carefully to your reference photo or inspiration reel.</p>
+            </div>
+            <button type="button" class="pick-btn" data-svc="Layer Cut & Styling">Book on WhatsApp →</button>
+          </article>
+          <article class="menu-card">
+            <div>
+              <div class="menu-card-top"><h3>Hair Colour &amp; Botox</h3><span class="price-tag">Ask rate</span></div>
+              <p>17+ review mentions for hair colour, plus smoothing hair botox treatments.</p>
+            </div>
+            <button type="button" class="pick-btn" data-svc="Hair Colour / Hair Botox">Book on WhatsApp →</button>
+          </article>
+          <article class="menu-card">
+            <div>
+              <div class="menu-card-top"><h3>Head Massage</h3><span class="price-tag">₹290+</span></div>
+              <p>Deep-relaxation scalp therapy praised across 9+ Google reviews.</p>
+            </div>
+            <button type="button" class="pick-btn" data-svc="Head Massage (₹290+)">Book on WhatsApp →</button>
+          </article>
+          <article class="menu-card">
+            <div>
+              <div class="menu-card-top"><h3>Hair Spa + Free Haircut</h3><span class="price-tag">₹899</span></div>
+              <p>Featured salon offer — nourishing hair spa session bundled with a trim.</p>
+            </div>
+            <button type="button" class="pick-btn" data-svc="Hair Spa Offer (₹899)">Book on WhatsApp →</button>
+          </article>
+          <article class="menu-card">
+            <div>
+              <div class="menu-card-top"><h3>Pedicure + Manicure</h3><span class="price-tag">₹699</span></div>
+              <p>Hands &amp; feet grooming combo featured on Hair Address's storefront poster.</p>
+            </div>
+            <button type="button" class="pick-btn" data-svc="Pedicure + Manicure Combo (₹699)">Book on WhatsApp →</button>
+          </article>
+          <article class="menu-card">
+            <div>
+              <div class="menu-card-top"><h3>Men's Grooming Combo</h3><span class="price-tag">₹999</span></div>
+              <p>Haircut, beard trim, clean-up &amp; head massage — plus nose/blackhead removal (₹400+).</p>
+            </div>
+            <button type="button" class="pick-btn" data-svc="Men's Grooming Combo (₹999)">Book on WhatsApp →</button>
+          </article>
+          <article class="menu-card">
+            <div>
+              <div class="menu-card-top"><h3>Women's Care Combo</h3><span class="price-tag">₹1,199</span></div>
+              <p>Pedicure, facial clean-up &amp; head massage — plus Gold Facial (₹999) &amp; Rica wax (₹799).</p>
+            </div>
+            <button type="button" class="pick-btn" data-svc="Women's Care Combo (₹1,199)">Book on WhatsApp →</button>
+          </article>
+          <article class="menu-card">
+            <div>
+              <div class="menu-card-top"><h3>Bridal &amp; Eyebrows</h3><span class="price-tag">Custom</span></div>
+              <p>Precision threading, occasion makeup, mehendi &amp; full bridal packages.</p>
+            </div>
+            <button type="button" class="pick-btn" data-svc="Eyebrows / Bridal Package">Book on WhatsApp →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="team">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="kicker">02 / Most Requested Stylists</span>
+            <h2>Loved for patience &amp; craft.</h2>
+          </div>
+        </div>
+        <div class="stylists">
+          <article class="stylist-card">
+            <div>
+              <span class="kicker" style="color:rgba(213,193,149,0.85);">Senior Stylist &amp; Beauty</span>
+              <h3>Mrs. Chitra</h3>
+              <p>Repeatedly thanked by Koramangala clients for matching inspiration reels accurately while preserving length, hair spas, and gentle eyebrow shaping.</p>
+            </div>
+            <button type="button" class="btn btn-gold" style="width:auto; align-self:flex-start;" data-svc="Haircut / Hair Spa" data-stylist="Mrs. Chitra">Request Mrs. Chitra →</button>
+          </article>
+          <article class="stylist-card">
+            <div>
+              <span class="kicker" style="color:rgba(213,193,149,0.85);">Hair &amp; Men's Grooming</span>
+              <h3>Vishwa</h3>
+              <p>Praised for clean blending, balanced layer cuts, refreshing head massages, and consistent precision for both men's and women's styling.</p>
+            </div>
+            <button type="button" class="btn btn-gold" style="width:auto; align-self:flex-start;" data-svc="Layer Cut / Men's Grooming" data-stylist="Vishwa">Request Vishwa →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="reviews">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="kicker">03 / Google Maps · 4.9 ★ (608 Reviews)</span>
+            <h2>Real Koramangala voices.</h2>
+          </div>
+          <p style="margin:0; color:var(--muted); font-size:0.94rem;">585 five-star ratings — verbatim quotes from recent visitors.</p>
+        </div>
+        <div class="rev-grid">
+          <article class="rev-card">
+            <div>
+              <span class="kicker">a week ago · Hair Spa &amp; Cut</span>
+              <blockquote>“I visited today for a hair spa and haircut, and had a wonderful experience! Mrs. Chitra from the team did an excellent job. I'm really happy with the service and the results.”</blockquote>
+            </div>
+            <div class="rev-foot"><strong>Vinita Lokhande</strong><span>★★★★★ Google</span></div>
+          </article>
+          <article class="rev-card">
+            <div>
+              <span class="kicker">4 months ago · Layer Cut</span>
+              <blockquote>“Amazing haircut... It matched the inspiration reel I showed to Chitra... She was so sweet and handled my hair with a lot of care... I asked her to not reduce my hair length and she put it intact.”</blockquote>
+            </div>
+            <div class="rev-foot"><strong>Mirudoddi Yashaswini</strong><span>★★★★★ Google</span></div>
+          </article>
+          <article class="rev-card">
+            <div>
+              <span class="kicker">a month ago · Eyebrows</span>
+              <blockquote>“I had a wonderful experience with Chitra! She did my eyebrows so beautifully. She is very kind, professional, and attentive to details.”</blockquote>
+            </div>
+            <div class="rev-foot"><strong>Purabi Das</strong><span>★★★★★ Google</span></div>
+          </article>
+          <article class="rev-card">
+            <div>
+              <span class="kicker">Verified Review · Vishwa</span>
+              <blockquote>“I had layer cut today by vishva — hair look come out very good and was so happy. The blending and balance of overall finish was so clean and professional.”</blockquote>
+            </div>
+            <div class="rev-foot"><strong>Google Reviewer</strong><span>★★★★★</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="book" style="border-bottom:0;">
+      <div class="wrap book-grid">
+        <div class="book-info">
+          <span class="kicker">04 / Visit Us · 1st Floor</span>
+          <h2 style="margin:0.4rem 0 0; font-family:var(--font-serif); font-size:2.6rem; line-height:1.02;">6th Block, Koramangala.</h2>
+          <dl>
+            <div>
+              <dt>Address</dt>
+              <dd>715/D, 7th Cross Rd, 17th C Main Rd, 6th Block, Koramangala, Bengaluru, Karnataka 560095</dd>
+            </div>
+            <div>
+              <dt>Hours</dt>
+              <dd>Mon, Wed – Sun: 8:30 AM – 9:00 PM<br>Tuesday: 10:00 AM – 9:00 PM</dd>
+            </div>
+            <div>
+              <dt>Phone &amp; Instagram</dt>
+              <dd><a href="tel:+918095658882">+91 80956 58882</a> · <a href="https://www.instagram.com/hair_address/" target="_blank" rel="noopener noreferrer">@hair_address ↗</a></dd>
+            </div>
+          </dl>
+          <a class="btn btn-outline" href="https://www.google.com/maps/place/Hair+Address+Unisex+Salon+Koramangala,+Bengaluru/@12.9372852,77.6243067,895m/data=!3m1!1e3!4m15!1m8!3m7!1s0x3bae15b473dd86b9:0x4dc8631b29bf1412!2sHair+Address+Unisex+Salon+Koramangala,+Bengaluru!8m2!3d12.9372912!4d77.6244044!10e5!16s%2Fg%2F11vzs5l3td!3m5!1s0x3bae15b473dd86b9:0x4dc8631b29bf1412!8m2!3d12.9372912!4d77.6244044!16s%2Fg%2F11vzs5l3td" target="_blank" rel="noopener noreferrer">Open Google Maps ↗</a>
+        </div>
+
+        <form class="book-box" id="ha-form" novalidate>
+          <h3>Book an Appointment</h3>
+          <p style="margin:0 0 1.25rem; color:rgba(248,245,239,0.75); font-size:0.9rem;">Opens WhatsApp directly to Hair Address (+91 80956 58882).</p>
+          <div class="field">
+            <label for="ha-name">Your name *</label>
+            <input type="text" id="ha-name" required minlength="2" autocomplete="name">
+            <div class="err">Please enter your name.</div>
+          </div>
+          <div class="field">
+            <label for="ha-svc">Service</label>
+            <select id="ha-svc">
+              <option>Layer Cut &amp; Styling</option>
+              <option>Hair Colour / Hair Botox</option>
+              <option>Head Massage (₹290+)</option>
+              <option>Hair Spa Offer (₹899)</option>
+              <option>Pedicure + Manicure Combo (₹699)</option>
+              <option>Men's Grooming Combo (₹999)</option>
+              <option>Women's Care Combo (₹1,199)</option>
+              <option>Eyebrows / Bridal Package</option>
+              <option>Haircut / Hair Spa</option>
+              <option>Layer Cut / Men's Grooming</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ha-stylist">Preferred Stylist</label>
+            <select id="ha-stylist">
+              <option>First available</option>
+              <option>Mrs. Chitra</option>
+              <option>Vishwa</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-gold">Confirm via WhatsApp →</button>
+          <p id="ha-status" role="status" aria-live="polite" style="margin:0.65rem 0 0; font-size:0.84rem; color:rgba(248,245,239,0.72);"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-row">
+      <span style="display:inline-flex; align-items:center; gap:0.6rem;">
+        <img src="assets/logo.png" alt="" style="height:24px; width:auto;">
+        Hair Address Unisex Salon · 6th Block, Koramangala
+      </span>
+      <span>Concept preview · Original HA logo, real salon photos &amp; Google reviews</span>
+    </div>
+  </footer>
+
+  <script>
+    const parts = new Intl.DateTimeFormat('en-IN', { timeZone: 'Asia/Kolkata', weekday: 'short', hour: 'numeric', hour12: false }).formatToParts(new Date());
+    const d = parts.find(p => p.type === 'weekday')?.value;
+    const h = Number(parts.find(p => p.type === 'hour')?.value);
+    const openHr = d === 'Tue' ? 10 : 8.5;
+    document.getElementById('ha-live').textContent = (h >= Math.floor(openHr) && h < 21)
+      ? '● Open Now · Koramangala · Closes 9 PM'
+      : `● Opens at ${d === 'Tue' ? '10:00 AM' : '8:30 AM'} · Koramangala`;
+
+    const svcEl = document.getElementById('ha-svc');
+    const stEl = document.getElementById('ha-stylist');
+    document.querySelectorAll('[data-svc]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        svcEl.value = btn.dataset.svc;
+        if (btn.dataset.stylist) stEl.value = btn.dataset.stylist;
+        document.getElementById('book').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        document.getElementById('ha-name').focus({ preventScroll: true });
+      });
+    });
+
+    const form = document.getElementById('ha-form');
+    const nameIn = document.getElementById('ha-name');
+    const msgEl = document.getElementById('ha-status');
+    nameIn.addEventListener('blur', () => { if (!CSS.supports('selector(:user-invalid)')) nameIn.classList.toggle('user-invalid-fallback', !nameIn.validity.valid); });
+    nameIn.addEventListener('input', () => { if (nameIn.validity.valid) nameIn.classList.remove('user-invalid-fallback'); });
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      if (!nameIn.validity.valid) { nameIn.classList.add('user-invalid-fallback'); nameIn.focus(); msgEl.textContent = 'Enter your name first.'; return; }
+      const txt = `Hi Hair Address Unisex Salon! I'm ${nameIn.value.trim()}. I'd like to book *${svcEl.value}* (Stylist: ${stEl.value}).`;
+      msgEl.textContent = 'Opening WhatsApp...';
+      window.open(`https://wa.me/918095658882?text=${encodeURIComponent(txt)}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>

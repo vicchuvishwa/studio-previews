@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Faith Cafe &amp; Roasters — Sector 4, HSR Layout</title>
+  <meta name="description" content="4.5-star (857 reviews) specialty coffee roastery & all-day breakfast cafe in Sector 4, HSR Layout, Bengaluru. Vietnamese coffee, matcha, sourdough toasts, burgers, pizza & pasta.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
+  <style>
+    /* Sunlit Greek-white & gold cafe aesthetic sampled from The Faith Cafe's actual white picket patio
+       and gold lettering wall nook (wall-logo.jpg + storefront.jpg). */
+    :root {
+      --bg: #fdfcf9;
+      --cream: #f4efe6;
+      --espresso: #231a15;
+      --gold: #a5803d;
+      --rose: #8f2334;
+      --sage: #3f5b48;
+      --muted: #5f564d;
+      --line: rgba(35, 26, 21, 0.12);
+      --font-serif: 'Fraunces', Georgia, serif;
+      --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--espresso);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.55;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+    .wrap { width: min(100% - 2rem, 1220px); margin-inline: auto; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(253, 252, 249, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding-block: 0.72rem;
+    }
+
+    .brand { display: inline-flex; align-items: center; gap: 0.65rem; text-decoration: none; }
+    .brand img { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 1px solid var(--line); }
+    .brand strong { display: block; font-family: var(--font-serif); font-size: 1.1rem; line-height: 1.05; }
+    .brand small { display: block; font-size: 0.72rem; color: var(--gold); letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; }
+
+    .nav-links { display: none; gap: 1.65rem; font-size: 0.9rem; color: var(--muted); }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { color: var(--espresso); }
+    @media (min-width: 820px) { .nav-links { display: flex; } }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 40px;
+      padding: 0.45rem 1.15rem;
+      border-radius: 999px;
+      background: var(--espresso);
+      color: var(--bg);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* Warm sunlit hero with arch nook photo */
+    .hero { padding-block: clamp(2.25rem, 5vw, 4rem); border-bottom: 1px solid var(--line); }
+    .hero-grid { display: grid; gap: 2.25rem; align-items: center; }
+    @media (min-width: 900px) { .hero-grid { grid-template-columns: 1.08fr 0.92fr; } }
+
+    .tagline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: clamp(2.55rem, 1.4rem + 3.8vw, 4.75rem);
+      line-height: 1.02;
+      letter-spacing: -0.025em;
+    }
+    .hero h1 em { font-style: italic; color: var(--rose); }
+
+    .hero-p { margin: 1.25rem 0 1.75rem; color: var(--muted); font-size: 1.04rem; max-width: 48ch; }
+
+    .btn-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-block-size: 48px;
+      padding: 0.7rem 1.4rem;
+      border-radius: 999px;
+      font: inherit;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+    }
+    .btn-dark { background: var(--espresso); color: var(--bg); }
+    .btn-dark:hover { background: var(--gold); }
+    .btn-line { border-color: var(--espresso); color: var(--espresso); background: transparent; }
+    .btn-line:hover { background: var(--cream); }
+
+    .amenities-line {
+      margin-top: 1.85rem;
+      padding-top: 1.15rem;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem 1.15rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* Arch photo frame mirroring the cafe's literal arched mirrors & rose nook */
+    .arch-wrap {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 0.9rem;
+      align-items: end;
+    }
+
+    .arch-frame {
+      margin: 0;
+      border-radius: 180px 180px 18px 18px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: var(--cream);
+    }
+    .arch-frame img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 40%; }
+
+    .food-frame {
+      margin: 0;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: var(--cream);
+    }
+    .food-frame img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 45%; }
+
+    /* Interactive Filterable Menu */
+    .section { padding-block: clamp(3.5rem, 6vw, 5.25rem); border-bottom: 1px solid var(--line); }
+    .section-cream { background: var(--cream); }
+
+    .kicker { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); display: block; }
+    .sec-title { margin: 0.4rem 0 0; font-family: var(--font-serif); font-weight: 400; font-size: clamp(2rem, 1.35rem + 2.5vw, 3.3rem); line-height: 1.05; }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-block: 1.5rem 2rem;
+    }
+
+    .filter-btn {
+      min-block-size: 42px;
+      padding: 0.45rem 1.05rem;
+      border-radius: 999px;
+      border: 1px solid rgba(35, 26, 21, 0.25);
+      background: var(--bg);
+      color: var(--espresso);
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .filter-btn[aria-pressed="true"] {
+      background: var(--espresso);
+      border-color: var(--espresso);
+      color: var(--bg);
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .dish {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 1.1rem 1.25rem;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+    .dish[hidden] { display: none; }
+    .dish strong { display: block; font-size: 0.98rem; }
+    .dish small { display: block; color: var(--muted); font-size: 0.82rem; margin-top: 0.15rem; }
+    .dish span.price { font-weight: 700; color: var(--gold); white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+    /* Cafe Space Dual Strip */
+    .space-grid { display: grid; gap: 1.25rem; }
+    @media (min-width: 780px) { .space-grid { grid-template-columns: 0.9fr 1.1fr; } }
+    .space-card { margin: 0; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--bg); display: flex; flex-direction: column; }
+    .space-card img { width: 100%; flex: 1; min-height: 280px; max-height: 440px; object-fit: cover; }
+    .space-card.patio img { object-position: center 62%; }
+    .space-card figcaption { padding: 0.9rem 1.1rem; display: flex; justify-content: space-between; font-size: 0.88rem; }
+
+    /* Verbatim Reviews */
+    .rev-grid { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 2rem; }
+    .rev-card {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .rev-card blockquote { margin: 0.5rem 0 0; font-family: var(--font-serif); font-size: 1.08rem; line-height: 1.46; }
+    .rev-foot { display: flex; justify-content: space-between; font-size: 0.84rem; color: var(--muted); }
+    .rev-foot strong { color: var(--espresso); }
+
+    /* Reserve / Visit */
+    .book-grid { display: grid; gap: 2.25rem; }
+    @media (min-width: 880px) { .book-grid { grid-template-columns: 0.95fr 1.05fr; align-items: start; } }
+
+    .visit dl { margin: 1.25rem 0; display: grid; gap: 1rem; }
+    .visit dt { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
+    .visit dd { margin: 0.2rem 0 0; font-size: 0.98rem; }
+
+    .reserve-card {
+      background: var(--espresso);
+      color: var(--bg);
+      border-radius: 18px;
+      padding: clamp(1.5rem, 3vw, 2.25rem);
+    }
+    .reserve-card h3 { margin: 0 0 0.3rem; font-family: var(--font-serif); font-size: 1.9rem; font-weight: 400; }
+    .field { margin-bottom: 1.1rem; }
+    .field label { display: block; font-size: 0.84rem; font-weight: 600; margin-bottom: 0.3rem; color: rgba(253,252,249,0.82); }
+    .field input, .field select {
+      width: 100%; font: inherit; font-size: max(1rem, 1em); min-block-size: 48px; padding: 0.65rem 0.85rem;
+      border-radius: 10px; border: 1px solid rgba(253,252,249,0.28); background: #2f241d; color: var(--bg);
+    }
+    .field input:user-invalid, .field input.user-invalid-fallback { border-color: #ff9c9c; }
+    .err { display: none; font-size: 0.82rem; color: #ffb3b3; margin-top: 0.25rem; }
+    .field input:user-invalid + .err, .field input.user-invalid-fallback + .err { display: block; }
+
+    footer { background: var(--bg); padding-block: 1.5rem 2rem; font-size: 0.84rem; color: var(--muted); }
+    .foot-flex { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; }
+    @media (max-width: 520px) { .brand small { display: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-row">
+      <a class="brand" href="#top">
+        <img src="assets/logo.png" alt="The Faith Cafe original logo">
+        <span>
+          <strong>The Faith Cafe</strong>
+          <small>&amp; Roasters · HSR Sector 4</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#menu">Menu</a>
+        <a href="#space">Vibe</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Reserve</a>
+      </nav>
+      <a class="nav-cta" href="#visit">Reserve Table</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="tagline">★ 4.5 · 857 Reviews · We have a love affair with coffee</span>
+          <h1>Slow mornings, <em>matcha</em> &amp; all-day plates.</h1>
+          <p class="hero-p">
+            Sunlit all-white cafe &amp; roastery on 17th Cross, Sector 4, HSR Layout. Open till <strong>midnight on weekdays</strong> and <strong>1:00 AM on weekends</strong> — built for work, brunch, or unhurried dates.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-dark" href="#menu">Explore Menu</a>
+            <a class="btn btn-line" href="tel:+917006161675">Call 070061 61675</a>
+          </div>
+          <div class="amenities-line">
+            <span>Indoor &amp; Patio</span><span>·</span>
+            <span>Free Wi-Fi &amp; Plugs</span><span>·</span>
+            <span>Pet-Friendly</span><span>·</span>
+            <span>Vegan Options</span><span>·</span>
+            <span>Halal Meat</span>
+          </div>
+        </div>
+
+        <div class="arch-wrap">
+          <figure class="arch-frame">
+            <img src="assets/wall-logo.jpg" alt="The Faith Cafe gold wall lettering with circular wooden seat and red roses">
+          </figure>
+          <figure class="food-frame">
+            <img src="assets/pizza-drinks.jpg" alt="Fresh veg pizza, iced matcha latte and chocolate shake at The Faith Cafe">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cream" id="menu">
+      <div class="wrap">
+        <span class="kicker">01 / Menu &amp; Real Prices</span>
+        <h2 class="sec-title">Crafted all day, until late.</h2>
+
+        <div class="filter-row" role="group" aria-label="Filter menu categories">
+          <button type="button" class="filter-btn" data-cat="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-cat="coffee" aria-pressed="false">Coffee &amp; Matcha</button>
+          <button type="button" class="filter-btn" data-cat="breakfast" aria-pressed="false">Breakfast &amp; Toasts</button>
+          <button type="button" class="filter-btn" data-cat="burgers" aria-pressed="false">Burgers &amp; Sandwiches</button>
+          <button type="button" class="filter-btn" data-cat="mains" aria-pressed="false">Pizza, Pasta &amp; Bowls</button>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+          <div class="dish" data-cat="coffee"><div><strong>Cappuccino</strong><small>House roast espresso</small></div><span class="price">₹190</span></div>
+          <div class="dish" data-cat="coffee"><div><strong>Turkish Coffee</strong><small>Rich traditional brew</small></div><span class="price">₹230</span></div>
+          <div class="dish" data-cat="coffee"><div><strong>Iced Matcha Latte</strong><small>Strawberry matcha also available</small></div><span class="price">₹245</span></div>
+          <div class="dish" data-cat="coffee"><div><strong>Vietnamese Coffee</strong><small>Cold-brewed &amp; silky</small></div><span class="price">₹249</span></div>
+          <div class="dish" data-cat="coffee"><div><strong>Chocolicious Milkshake</strong><small>Thick cafe shake</small></div><span class="price">₹250</span></div>
+          <div class="dish" data-cat="coffee"><div><strong>Green Smoothie</strong><small>Fresh blend · also Whey Protein ₹350</small></div><span class="price">₹280</span></div>
+
+          <div class="dish" data-cat="breakfast"><div><strong>Classic French Toast</strong><small>Reviewer favourite</small></div><span class="price">₹280</span></div>
+          <div class="dish" data-cat="breakfast"><div><strong>Granola / Chia Bowl</strong><small>Light morning start</small></div><span class="price">₹280</span></div>
+          <div class="dish" data-cat="breakfast"><div><strong>Classic / Seasonal Pancake</strong><small>Warm stack with toppings</small></div><span class="price">₹300+</span></div>
+          <div class="dish" data-cat="breakfast"><div><strong>Avocado Toast</strong><small>Signature sourdough plate</small></div><span class="price">₹350</span></div>
+          <div class="dish" data-cat="breakfast"><div><strong>Sunrise Graze Platter</strong><small>Eggs, grilled chicken, mushrooms, beans &amp; toast</small></div><span class="price">Special</span></div>
+          <div class="dish" data-cat="breakfast"><div><strong>Sumac Chicken Keema Hummus</strong><small>Served with warm pita bread</small></div><span class="price">Special</span></div>
+
+          <div class="dish" data-cat="burgers"><div><strong>Korean Fried Paneer Burger</strong><small>Smashed style</small></div><span class="price">₹390</span></div>
+          <div class="dish" data-cat="burgers"><div><strong>Pesto Paneer Sandwich</strong><small>Gourmet grilled</small></div><span class="price">₹410</span></div>
+          <div class="dish" data-cat="burgers"><div><strong>Smash Chicken Burger</strong><small>House signature</small></div><span class="price">₹440</span></div>
+          <div class="dish" data-cat="burgers"><div><strong>BBQ Smoked Chicken Sandwich</strong><small>Also Peri-Peri Chicken ₹450</small></div><span class="price">₹450</span></div>
+          <div class="dish" data-cat="burgers"><div><strong>Guacamole Black Bean Burger</strong><small>Fresh vegetarian option</small></div><span class="price">₹460</span></div>
+          <div class="dish" data-cat="burgers"><div><strong>Guacamole Egg Croissant</strong><small>All-day bakery special</small></div><span class="price">₹480</span></div>
+
+          <div class="dish" data-cat="mains"><div><strong>Mexican Rice Bowl</strong><small>Veg ₹320 · Non-Veg ₹380</small></div><span class="price">₹320+</span></div>
+          <div class="dish" data-cat="mains"><div><strong>Classic Margherita Pizza</strong><small>Also BBQ / Pepperoni ₹450 · Seafood ₹480</small></div><span class="price">₹350</span></div>
+          <div class="dish" data-cat="mains"><div><strong>Creamy Pesto Paneer Bowl</strong><small>Warm hearty bowl</small></div><span class="price">₹350</span></div>
+          <div class="dish" data-cat="mains"><div><strong>Arabiata / Pesto Pasta</strong><small>Veg ₹410 · Non-Veg ₹450</small></div><span class="price">₹410+</span></div>
+          <div class="dish" data-cat="mains"><div><strong>Pink Pasta (Non-Veg)</strong><small>Rich tomato-cream sauce</small></div><span class="price">₹500</span></div>
+          <div class="dish" data-cat="mains"><div><strong>Cheese Fondue Plate</strong><small>Warm bread, veggies &amp; dips</small></div><span class="price">Special</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="space">
+      <div class="wrap">
+        <span class="kicker">02 / The Cafe Space</span>
+        <h2 class="sec-title" style="margin-bottom:1.75rem;">White picket patio to late-night tables.</h2>
+        <div class="space-grid">
+          <figure class="space-card patio">
+            <img src="assets/storefront.jpg" alt="The Faith Cafe and Roasters exterior patio with white picket fence in HSR Sector 4">
+            <figcaption><strong>17th Cross Entrance</strong><span style="color:var(--muted);">Sector 4, HSR</span></figcaption>
+          </figure>
+          <figure class="space-card">
+            <img src="assets/latte-food.jpg" alt="The Faith Cafe airy white dining room with hanging greenery and cane chairs">
+            <figcaption><strong>Indoor Work &amp; Dining Lounge</strong><span style="color:var(--muted);">Wi-Fi · Plug Points</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cream" id="reviews">
+      <div class="wrap">
+        <span class="kicker">03 / 857 Reviews · 4.5 ★</span>
+        <h2 class="sec-title">What guests love ordering.</h2>
+        <div class="rev-grid">
+          <article class="rev-card">
+            <div>
+              <span class="kicker">a month ago · Google Maps</span>
+              <blockquote>“Tried their Sunrise Graze Platter for breakfast, and it was absolutely delicious... Also tried their Sumac Chicken Keema Hummus, which was equally impressive. A lovely place for breakfast and delicious food.”</blockquote>
+            </div>
+            <div class="rev-foot"><strong>CHANDAN</strong><span>★★★★★</span></div>
+          </article>
+          <article class="rev-card">
+            <div>
+              <span class="kicker">4 months ago · Google Maps</span>
+              <blockquote>“The service is top notch. Have been to multiple 5 star restaurants and the staff here is similarly professional. Food taste is really good and drinks are awesome too.”</blockquote>
+            </div>
+            <div class="rev-foot"><strong>Sam</strong><span>★★★★★</span></div>
+          </article>
+          <article class="rev-card">
+            <div>
+              <span class="kicker">Swiggy Dineout</span>
+              <blockquote>“Very clean, very airy, non-intrusive. You can sit here and just talk, it's not noisy... Kashmiri kahwa reminded her of Ladakh... served to us by Rayees, who was very prompt and helpful.”</blockquote>
+            </div>
+            <div class="rev-foot"><strong>Vaibhav Gupta</strong><span>★★★★★</span></div>
+          </article>
+          <article class="rev-card">
+            <div>
+              <span class="kicker">Swiggy Dineout</span>
+              <blockquote>“Would definitely recommend trying the hummus and the French toast. The coffee was a standout and easily one of the highlights of the meal. A great spot for a quiet afternoon, or a casual date.”</blockquote>
+            </div>
+            <div class="rev-foot"><strong>Mohammed Adil</strong><span>★★★★★</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="visit">
+      <div class="wrap book-grid">
+        <div class="visit">
+          <span class="kicker">04 / Visit The Faith Cafe</span>
+          <h2 class="sec-title">17th Cross, Sector 4, HSR.</h2>
+          <dl>
+            <div><dt>Address</dt><dd>Plot No. 448, Ground Floor, 17th Cross, 17th Main, Sector 4, HSR Layout, Bengaluru 560102</dd></div>
+            <div><dt>Timings</dt><dd>Mon–Fri: 8:00 AM – 12:00 AM<br>Sat–Sun: 8:00 AM – 1:00 AM</dd></div>
+            <div><dt>Phone &amp; Social</dt><dd><a href="tel:+917006161675">+91 70061 61675</a> · <a href="https://www.instagram.com/thefaith.cafe/" target="_blank" rel="noopener noreferrer">@thefaith.cafe ↗</a></dd></div>
+          </dl>
+          <a class="btn btn-line" href="https://www.google.com/maps/place/The+Faith+Cafe/@12.9122914,77.6419943,1791m/data=!3m1!1e3!4m10!1m2!2m1!1scafe+Sector+2+HSR+Layout+Bengaluru!3m6!1s0x3bae151380a5efd7:0x4fdae91d3369109e!8m2!3d12.9123589!4d77.6419972" target="_blank" rel="noopener noreferrer">Open Google Maps ↗</a>
+        </div>
+
+        <form class="reserve-card" id="cafe-form" novalidate>
+          <h3>Reserve a Table or Pre-Order</h3>
+          <p style="margin:0 0 1.25rem; color:rgba(253,252,249,0.72); font-size:0.9rem;">Opens WhatsApp straight to the cafe (+91 70061 61675).</p>
+          <div class="field">
+            <label for="f-name">Your name *</label>
+            <input type="text" id="f-name" required minlength="2" autocomplete="name">
+            <div class="err">Please enter your name.</div>
+          </div>
+          <div class="field">
+            <label for="f-guests">Group Size</label>
+            <select id="f-guests">
+              <option>2 guests</option>
+              <option>3–4 guests</option>
+              <option>5–8 guests (group table)</option>
+              <option>Solo work seat (Wi-Fi + plug)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-when">When?</label>
+            <select id="f-when">
+              <option>Breakfast (8 AM – 12 PM)</option>
+              <option>Afternoon / Work (12 – 5 PM)</option>
+              <option>Evening / Dinner (5 – 10 PM)</option>
+              <option>Late night (10 PM – 12 AM)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn" style="width:100%; background:#f4efe6; color:#231a15;">Message on WhatsApp →</button>
+          <p id="f-status" role="status" aria-live="polite" style="margin:0.65rem 0 0; font-size:0.84rem; color:rgba(253,252,249,0.72);"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-flex">
+      <span style="display:inline-flex; align-items:center; gap:0.55rem;">
+        <img src="assets/logo.png" alt="" width="26" height="26" style="border-radius:50%;">
+        <strong>The Faith Cafe &amp; Roasters</strong> · Sector 4, HSR Layout
+      </span>
+      <span>Concept preview · Original logo, real menu prices &amp; photos</span>
+    </div>
+  </footer>
+
+  <script>
+    // Filter menu cleanly
+    const btns = [...document.querySelectorAll('.filter-btn')];
+    const dishes = [...document.querySelectorAll('.dish')];
+    btns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const cat = btn.dataset.cat;
+        btns.forEach(b => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+        dishes.forEach(d => { d.hidden = cat !== 'all' && d.dataset.cat !== cat; });
+      });
+    });
+
+    const form = document.getElementById('cafe-form');
+    const nameIn = document.getElementById('f-name');
+    const st = document.getElementById('f-status');
+    nameIn.addEventListener('blur', () => { if (!CSS.supports('selector(:user-invalid)')) nameIn.classList.toggle('user-invalid-fallback', !nameIn.validity.valid); });
+    nameIn.addEventListener('input', () => { if (nameIn.validity.valid) nameIn.classList.remove('user-invalid-fallback'); });
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      if (!nameIn.validity.valid) { nameIn.classList.add('user-invalid-fallback'); nameIn.focus(); st.textContent = 'Enter your name first.'; return; }
+      const g = document.getElementById('f-guests').value;
+      const w = document.getElementById('f-when').value;
+      const txt = `Hi The Faith Cafe! I'm ${nameIn.value.trim()}. Could we reserve for *${g}* — ${w}?`;
+      st.textContent = 'Opening WhatsApp...';
+      window.open(`https://wa.me/917006161675?text=${encodeURIComponent(txt)}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>

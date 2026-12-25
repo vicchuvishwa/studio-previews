@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bengaluru Client Previews</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      background: #111110;
+      color: #f4f2ec;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      display: grid;
+      place-items: center;
+      padding: 2rem 1rem;
+    }
+    main { width: min(100%, 720px); }
+    h1 { margin: 0 0 0.5rem; font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -0.02em; }
+    p { margin: 0 0 2rem; color: #a7a39b; }
+    .list { display: grid; gap: 0.9rem; }
+    a {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.25rem 1.4rem;
+      background: #1b1b19;
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 12px;
+      color: inherit;
+      text-decoration: none;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    a:hover { border-color: #f4f2ec; transform: translateY(-2px); }
+    strong { display: block; font-size: 1.08rem; }
+    span { font-size: 0.86rem; color: #a7a39b; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Client Preview Sites</h1>
+    <p>Mobile-first custom redesign concepts for Bengaluru businesses.</p>
+    <div class="list">
+      <a href="rare-unisex-salon/">
+        <div><strong>RARE Unisex Salon</strong><span>4.9★ · 250 reviews · 24th Main, HSR Layout</span></div>
+        <span>Open →</span>
+      </a>
+      <a href="dr-pallavis-dental-care/">
+        <div><strong>Dr. Pallavi's Dental Care</strong><span>5.0★ · 214 reviews · HAL 2nd Stage, Indiranagar</span></div>
+        <span>Open →</span>
+      </a>
+      <a href="good-move-studios/">
+        <div><strong>Good Move Studios</strong><span>4.9★ · 376 reviews · 80 Feet Rd, Koramangala</span></div>
+        <span>Open →</span>
+      </a>
+    </div>
+  </main>
+</body>
+</html>

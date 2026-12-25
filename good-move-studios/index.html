@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Good Move Studios — Dance Academy &amp; Fitness Space · Koramangala</title>
+  <meta name="description" content="4.9-star dance academy & fitness space (376 reviews) on 80 Feet Rd, Koramangala 4th Block, Bengaluru. Semi-classical courses, workshops, wedding choreography & private lessons.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Caveat:wght@600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* Color system sampled DIRECTLY from Good Move Studios' REAL physical room (studio-1.jpg):
+       matte charcoal ceiling, emerald green slatted wall, warm sprung-oak floor, neon script glow. */
+    :root {
+      --bg: #0c120f;
+      --emerald: #1c6b42;
+      --emerald-dark: #103c26;
+      --oak: #d4a15e;
+      --neon: #e4ffbd;
+      --cream: #f4f1ea;
+      --ink-light: #f6f8f5;
+      --ink-muted: #b7c6bd;
+      --ink-dark: #101713;
+      --line-light: rgba(246, 248, 245, 0.16);
+      --danger: #ff7b7b;
+      --font-display: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-script: 'Caveat', cursive;
+      --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink-light);
+      font-family: var(--font-display);
+      font-size: 1rem;
+      line-height: 1.5;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+
+    :focus-visible {
+      outline: 2px solid var(--neon);
+      outline-offset: 3px;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .wrap {
+      width: min(100% - 2rem, 1240px);
+      margin-inline: auto;
+    }
+
+    /* Full-bleed Studio Hero using REAL emerald neon-wall photograph */
+    .hero {
+      position: relative;
+      min-block-size: min(100svh, 820px);
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      background: #0c120f;
+      overflow: hidden;
+    }
+
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 54% 28%;
+    }
+
+    @media (max-width: 640px) {
+      .hero-img {
+        object-position: 52% 10%;
+        height: 62%;
+      }
+      .hero::after {
+        background:
+          linear-gradient(180deg, rgba(12, 18, 15, 0.7) 0%, rgba(12, 18, 15, 0.08) 28%, rgba(12, 18, 15, 0.98) 60%, #0c120f 100%);
+      }
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(12, 18, 15, 0.72) 0%, rgba(12, 18, 15, 0.25) 38%, rgba(12, 18, 15, 0.92) 100%);
+      pointer-events: none;
+    }
+
+    .hero-nav, .hero-spacer, .hero-bottom {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding-block: 1.15rem;
+    }
+
+    .script-mark {
+      font-family: var(--font-script);
+      font-size: 1.9rem;
+      line-height: 1;
+      color: var(--neon);
+      text-decoration: none;
+      text-shadow: 0 0 18px rgba(228, 255, 189, 0.45);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .nav-actions a.ig-link {
+      display: none;
+      text-decoration: none;
+      color: var(--ink-light);
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    @media (min-width: 720px) { .nav-actions a.ig-link { display: inline; } }
+
+    .neon-pill {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 40px;
+      padding: 0.45rem 1.1rem;
+      border-radius: 999px;
+      background: var(--neon);
+      color: var(--ink-dark);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    .hero-bottom {
+      padding-block: 2rem clamp(2.25rem, 5vw, 3.75rem);
+      display: grid;
+      gap: 1.5rem;
+      align-items: end;
+    }
+
+    @media (min-width: 860px) {
+      .hero-bottom { grid-template-columns: 1.25fr 0.75fr; }
+    }
+
+    .hero h1 {
+      margin: 0.55rem 0 0;
+      font-size: clamp(2.7rem, 1.3rem + 5.2vw, 5.8rem);
+      font-weight: 800;
+      line-height: 0.94;
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+    }
+
+    .hero h1 span {
+      color: var(--neon);
+      font-family: var(--font-script);
+      font-weight: 600;
+      font-size: 1.08em;
+      letter-spacing: 0;
+    }
+
+    .hero-side {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      align-items: flex-start;
+    }
+
+    .hero-side p {
+      margin: 0;
+      color: #e4ebe6;
+      font-size: 1.02rem;
+      max-width: 42ch;
+    }
+
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-block-size: 48px;
+      padding: 0.7rem 1.4rem;
+      border-radius: 999px;
+      font: inherit;
+      font-size: 0.94rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: transform 0.18s ease, background-color 0.18s ease;
+    }
+
+    .btn-neon { background: var(--neon); color: var(--ink-dark); }
+    .btn-neon:hover { transform: translateY(-2px); background: #ffffff; }
+    .btn-ghost { border-color: rgba(246, 248, 245, 0.45); color: var(--ink-light); background: rgba(12, 18, 15, 0.4); }
+    .btn-ghost:hover { border-color: var(--neon); color: var(--neon); }
+
+    /* Interactive Style Tabs (Think dance kinetic switching) */
+    .tabs-band {
+      background: var(--emerald-dark);
+      padding-block: clamp(3.5rem, 6vw, 5.5rem);
+      border-block: 1px solid var(--line-light);
+    }
+
+    .tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-block: 1.75rem 2rem;
+    }
+
+    .tab-btn {
+      min-block-size: 44px;
+      padding: 0.55rem 1.15rem;
+      border-radius: 999px;
+      border: 1.5px solid rgba(228, 255, 189, 0.35);
+      background: transparent;
+      color: var(--ink-light);
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background: var(--neon);
+      border-color: var(--neon);
+      color: var(--ink-dark);
+    }
+
+    .tab-panel {
+      display: grid;
+      gap: 1.75rem;
+      padding: clamp(1.5rem, 3vw, 2.5rem);
+      background: var(--bg);
+      border: 1px solid var(--line-light);
+      border-radius: 16px;
+    }
+
+    .tab-panel[hidden] { display: none; }
+
+    @media (min-width: 820px) {
+      .tab-panel:not([hidden]) {
+        grid-template-columns: 1.1fr 0.9fr;
+        align-items: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .tab-panel:not([hidden]) {
+        animation: panel-wipe 0.35s ease-out both;
+      }
+      @keyframes panel-wipe {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    }
+
+    .tab-panel h3 {
+      margin: 0.45rem 0 0.75rem;
+      font-size: clamp(1.8rem, 1.3rem + 1.8vw, 2.6rem);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+    }
+
+    .tab-panel p { margin: 0 0 1.25rem; color: var(--ink-muted); max-width: 50ch; }
+
+    .detail-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .detail-chips span {
+      padding: 0.35rem 0.75rem;
+      background: rgba(28, 107, 66, 0.28);
+      border: 1px solid rgba(228, 255, 189, 0.25);
+      border-radius: 6px;
+      font-size: 0.84rem;
+      color: var(--neon);
+    }
+
+    .panel-fact {
+      background: var(--emerald-dark);
+      border: 1px solid rgba(228, 255, 189, 0.2);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    .panel-fact div {
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--line-light);
+    }
+    .panel-fact div:last-child { padding-bottom: 0; border-bottom: 0; }
+    .panel-fact strong { display: block; font-size: 1.15rem; color: var(--neon); margin-top: 0.2rem; }
+
+    /* Staggered REAL community photo showcase */
+    .community-band {
+      background: var(--cream);
+      color: var(--ink-dark);
+      padding-block: clamp(3.5rem, 6vw, 5.5rem);
+    }
+
+    .community-grid {
+      display: grid;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .community-grid { grid-template-columns: 1.2fr 0.8fr; }
+    }
+
+    .group-photo {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      background: var(--emerald-dark);
+      box-shadow: 0 24px 60px rgba(12, 18, 15, 0.16);
+    }
+
+    .group-photo img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: center 25%;
+    }
+
+    .group-caption {
+      background: var(--bg);
+      color: var(--ink-light);
+      padding: 0.95rem 1.2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .stat-stack {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .stat-box {
+      padding: 1.4rem;
+      background: #fff;
+      border: 1px solid rgba(16, 23, 19, 0.12);
+      border-radius: 12px;
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 2.3rem;
+      font-weight: 800;
+      color: var(--emerald);
+      line-height: 1;
+    }
+
+    .stat-box p { margin: 0.4rem 0 0; color: #3f4b44; font-size: 0.94rem; }
+
+    /* Real student voices masonry */
+    .voices-band {
+      background: var(--bg);
+      padding-block: clamp(3.5rem, 6vw, 5.5rem);
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .voices-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.15rem;
+      margin-top: 2rem;
+    }
+
+    .voice-card {
+      background: #141d18;
+      border: 1px solid var(--line-light);
+      border-radius: 14px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.15rem;
+    }
+
+    .voice-card p {
+      margin: 0.65rem 0 0;
+      font-size: 0.98rem;
+      line-height: 1.5;
+      color: #e6ece8;
+    }
+
+    .voice-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.35rem 0.75rem;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--line-light);
+    }
+
+    .voice-meta strong { color: var(--neon); white-space: nowrap; }
+
+    /* Weekly Schedule Matrix + WhatsApp Trial Form */
+    .book-band {
+      background: var(--emerald-dark);
+      padding-block: clamp(3.5rem, 6vw, 5.5rem);
+    }
+
+    .book-split {
+      display: grid;
+      gap: 2.25rem;
+    }
+
+    @media (min-width: 900px) {
+      .book-split { grid-template-columns: 0.95fr 1.05fr; align-items: start; }
+    }
+
+    .schedule-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-block: 1.25rem 1.75rem;
+      font-size: 0.94rem;
+    }
+
+    .schedule-table th,
+    .schedule-table td {
+      padding: 0.75rem 0.5rem;
+      text-align: left;
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .schedule-table th {
+      color: var(--neon);
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+    }
+
+    .trial-card {
+      background: var(--cream);
+      color: var(--ink-dark);
+      border-radius: 16px;
+      padding: clamp(1.5rem, 3vw, 2.25rem);
+    }
+
+    .trial-card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+
+    .field { margin-bottom: 1.15rem; }
+    .field label { display: block; font-size: 0.86rem; font-weight: 700; margin-bottom: 0.3rem; }
+    .field input,
+    .field select {
+      width: 100%;
+      font: inherit;
+      font-size: max(1rem, 1em);
+      min-block-size: 48px;
+      padding: 0.65rem 0.85rem;
+      border: 1.5px solid rgba(16, 23, 19, 0.3);
+      border-radius: 10px;
+      background: #fff;
+      color: var(--ink-dark);
+    }
+
+    .field input:user-invalid,
+    .field input.user-invalid-fallback { border-color: #b42318; }
+    .err { display: none; color: #b42318; font-size: 0.84rem; margin-top: 0.25rem; }
+    .field input:user-invalid + .err,
+    .field input.user-invalid-fallback + .err { display: block; }
+
+    .btn-dark-solid {
+      width: 100%;
+      background: var(--emerald);
+      color: #fff;
+      border-color: var(--emerald);
+    }
+    .btn-dark-solid:hover { background: var(--bg); }
+
+    footer {
+      background: var(--bg);
+      color: var(--ink-muted);
+      padding-block: 1.5rem 2rem;
+      border-top: 1px solid var(--line-light);
+    }
+
+    .foot-flex {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <img class="hero-img" src="assets/studio-1.jpg" alt="Good Move Studio emerald green slatted wall and glowing neon sign in Koramangala">
+      <header class="wrap hero-nav">
+        <a class="script-mark" href="#">Good Move Studio</a>
+        <div class="nav-actions">
+          <a class="ig-link" href="https://www.instagram.com/GoodMove_Studios/" target="_blank" rel="noopener noreferrer">@GoodMove_Studios ↗</a>
+          <a class="neon-pill" href="#book">Join a Batch</a>
+        </div>
+      </header>
+      <div class="hero-spacer"></div>
+      <div class="wrap hero-bottom">
+        <div>
+          <span class="mono" style="color:var(--neon);">4.9 ★ · 376 Google Reviews · 80 Feet Rd, Koramangala 4th Block</span>
+          <h1>Move in <span>good</span><br>company.</h1>
+        </div>
+        <div class="hero-side">
+          <p>
+            Semi-classical courses, high-energy choreography workshops, private lessons &amp; beginner fitness on a warm sprung-oak floor in S.T. Bed, Koramangala.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-neon" href="#book">Book Trial on WhatsApp</a>
+            <a class="btn btn-ghost" href="tel:+919611243065">Call 096112 43065</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Style Tabs -->
+    <section class="tabs-band" id="classes">
+      <div class="wrap">
+        <span class="mono" style="color:var(--neon);">01 / Programs &amp; Choreographers</span>
+        <h2 style="margin:0.4rem 0 0; font-size:clamp(2rem, 1.3rem + 2.6vw, 3.25rem); letter-spacing:-0.025em;">Pick your format.</h2>
+
+        <div class="tab-bar" role="tablist" aria-label="Studio class formats">
+          <button type="button" class="tab-btn" role="tab" id="t-semi" aria-selected="true" aria-controls="p-semi">Semi-Classical (5-Week)</button>
+          <button type="button" class="tab-btn" role="tab" id="t-work" aria-selected="false" aria-controls="p-work">Guest Workshops</button>
+          <button type="button" class="tab-btn" role="tab" id="t-wed" aria-selected="false" aria-controls="p-wed">Wedding &amp; Choreography</button>
+          <button type="button" class="tab-btn" role="tab" id="t-priv" aria-selected="false" aria-controls="p-priv">Private &amp; Fitness</button>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="p-semi" aria-labelledby="t-semi">
+          <div>
+            <span class="mono" style="color:var(--oak);">Beginner Friendly</span>
+            <h3>Semi-Classical 5-Week Course</h3>
+            <p>Structured foundation batches praised by first-timers for patient, enthusiastic teaching — build rhythm, grace, and confidence step by step.</p>
+            <div class="detail-chips">
+              <span>Absolute Beginner Welcome</span>
+              <span>Thaalam &amp; Expression</span>
+              <span>5-Week Cohort</span>
+            </div>
+            <button type="button" class="btn btn-neon" data-pick="Semi-Classical 5-Week Course">Ask Next Batch Date →</button>
+          </div>
+          <div class="panel-fact">
+            <div><span class="mono">Rated by Students</span><strong>“Great price” · Beginner's classes</strong></div>
+            <div><span class="mono">Floor</span><strong>Warm Oak Sprung Studio · 3rd Floor</strong></div>
+            <div><span class="mono">Extras</span><strong>Performance recorded in-house</strong></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="p-work" aria-labelledby="t-work" hidden>
+          <div>
+            <span class="mono" style="color:var(--oak);">Weekend Intensives</span>
+            <h3>Guest Artist Workshops</h3>
+            <p>Seamless, well-organized drop-in workshops featuring standout choreographers like <strong>Sohum Deb</strong>, <strong>Aishwarya</strong> (Thaalam), and <strong>Radhika Ma'am</strong>.</p>
+            <div class="detail-chips">
+              <span>Sohum Deb</span>
+              <span>Aishwarya · Thaalam</span>
+              <span>Radhika Ma'am</span>
+            </div>
+            <button type="button" class="btn btn-neon" data-pick="Weekend Dance Workshop">Get Upcoming Workshop Lineup →</button>
+          </div>
+          <div class="panel-fact">
+            <div><span class="mono">Highlight</span><strong>Dedicated videographer records everyone</strong></div>
+            <div><span class="mono">Vibe</span><strong>Passionate group · zero ego</strong></div>
+            <div><span class="mono">Updates</span><strong>@GoodMove_Studios on Instagram</strong></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="p-wed" aria-labelledby="t-wed" hidden>
+          <div>
+            <span class="mono" style="color:var(--oak);">Custom Routines</span>
+            <h3>Wedding, Sangeet &amp; Choreography</h3>
+            <p>Bollywood, Contemporary, Hip-Hop, and Semi-Classical choreography crafted cleanly for sangeet nights, performances, and reels.</p>
+            <div class="detail-chips">
+              <span>Sangeet Prep</span>
+              <span>Reel-Ready Routines</span>
+              <span>Online &amp; In-Studio</span>
+            </div>
+            <button type="button" class="btn btn-neon" data-pick="Wedding / Custom Choreography">Plan Choreography →</button>
+          </div>
+          <div class="panel-fact">
+            <div><span class="mono">Styles</span><strong>Classical · Bollywood · Hip-Hop · Contemporary</strong></div>
+            <div><span class="mono">Location</span><strong>80 Feet Rd, Koramangala 4th Block</strong></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="p-priv" aria-labelledby="t-priv" hidden>
+          <div>
+            <span class="mono" style="color:var(--oak);">1-on-1 &amp; Small Group</span>
+            <h3>Private Lessons &amp; Fitness Space</h3>
+            <p>Flexible 1-on-1 coaching sessions, small group rehearsals, and accessible studio rentals right on 80 Feet Road.</p>
+            <div class="detail-chips">
+              <span>Wheelchair-Accessible Seating</span>
+              <span>Accessible Restroom</span>
+              <span>Reasonable Pricing</span>
+            </div>
+            <button type="button" class="btn btn-neon" data-pick="Private Lesson / Studio Rental">Check Slot Availability →</button>
+          </div>
+          <div class="panel-fact">
+            <div><span class="mono">Open Daily</span><strong>Mon–Fri 11–8:30 · Sat–Sun 9–8</strong></div>
+            <div><span class="mono">Direct</span><strong>+91 96112 43065</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REAL Community Photo Showcase -->
+    <section class="community-band">
+      <div class="wrap community-grid">
+        <figure class="group-photo" style="margin:0;">
+          <img src="assets/studio-4.jpg" alt="Smiling Good Move Studios workshop participants standing in front of the glowing green studio wall">
+          <figcaption class="group-caption">
+            <span class="mono">Real Workshop Batch · Koramangala 4th Block</span>
+            <span class="mono" style="color:var(--neon);">@GoodMove_Studios</span>
+          </figcaption>
+        </figure>
+        <div class="stat-stack">
+          <div class="stat-box">
+            <strong>4.9 ★</strong>
+            <p>Across 376 verified Google Maps reviews — one of Koramangala's highest-rated creative spaces.</p>
+          </div>
+          <div class="stat-box">
+            <strong>In-House Video</strong>
+            <p>Students specifically shout out the sweet videographer who patiently records every participant's performance.</p>
+          </div>
+          <div class="stat-box">
+            <strong>Beginner-Safe</strong>
+            <p>Designed so total first-timers feel welcomed, guided, and proud of what they learn in just one batch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Verbatim Google Reviews -->
+    <section class="voices-band" id="reviews">
+      <div class="wrap">
+        <span class="mono" style="color:var(--neon);">02 / Real Google Reviews</span>
+        <h2 style="margin:0.4rem 0 0; font-size:clamp(2rem, 1.3rem + 2.4vw, 3rem); letter-spacing:-0.025em;">What dancers say after class.</h2>
+
+        <div class="voices-grid">
+          <article class="voice-card">
+            <div>
+              <span class="mono" style="color:var(--oak);">4 days ago · Thaalam Workshop</span>
+              <p>“Had been to the Thaalam workshop by Aishwarya and I must say it was amazing. The space, the professionalism and the patience moved me. Also the videographer... was so sweet to record everybody's performance so patiently. I am a total stranger to the people whose names I've mentioned so you can trust me on this review!”</p>
+            </div>
+            <div class="voice-meta"><strong>Shweta Vishwanath</strong><span>★★★★ · Google</span></div>
+          </article>
+
+          <article class="voice-card">
+            <div>
+              <span class="mono" style="color:var(--oak);">4 months ago · Semi-Classical</span>
+              <p>“The semi classical 5 week course was really good. The teacher taught us with so much patience and enthusiasm. I personally learnt a lot despite being an absolute beginner.”</p>
+            </div>
+            <div class="voice-meta"><strong>Moni Sha</strong><span>★★★★★ · Great price</span></div>
+          </article>
+
+          <article class="voice-card">
+            <div>
+              <span class="mono" style="color:var(--oak);">4 months ago · Workshop</span>
+              <p>“A heartfelt thank you to Sohum Deb sir for such an incredible workshop. A big thank you to the organisers for putting together such a well-planned and seamless workshop.”</p>
+            </div>
+            <div class="voice-meta"><strong>surya babu</strong><span>★★★★★ · Reasonable price</span></div>
+          </article>
+
+          <article class="voice-card">
+            <div>
+              <span class="mono" style="color:var(--oak);">3 months ago · Workshop</span>
+              <p>“Great studio. Well maintained and very good management. So glad you all held Radhika Ma'am's workshop. Would love to visit again for future workshops.”</p>
+            </div>
+            <div class="voice-meta"><strong>Rituparna Shome</strong><span>★★★★★ · Google</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Weekly Matrix + WhatsApp Trial -->
+    <section class="book-band" id="book">
+      <div class="wrap book-split">
+        <div>
+          <span class="mono" style="color:var(--neon);">03 / Find The Studio</span>
+          <h2 style="margin:0.4rem 0 0.75rem; font-size:clamp(2rem, 1.3rem + 2.2vw, 2.85rem); line-height:1.05;">3rd Floor, 80 Feet Road, Koramangala.</h2>
+          <p style="color:var(--ink-muted); margin:0 0 1.25rem;">No. 14, 80 Feet Rd, 4th Block, S.T. Bed, Koramangala, Bengaluru 560047. Wheelchair-accessible seating &amp; toilet.</p>
+
+          <table class="schedule-table" aria-label="Studio open hours">
+            <thead><tr><th>Days</th><th>Hours</th><th>Best For</th></tr></thead>
+            <tbody>
+              <tr><td>Mon – Fri</td><td>11:00 AM – 8:30 PM</td><td>Courses &amp; evening batches</td></tr>
+              <tr><td>Sat – Sun</td><td>9:00 AM – 8:00 PM</td><td>Guest workshops &amp; rehearsals</td></tr>
+            </tbody>
+          </table>
+
+          <div class="cta-row">
+            <a class="btn btn-neon" href="https://www.google.com/maps/place/Good+Move+Studios+,Fitness+Space+%26+Dance+Academy+-+Koramangala/@12.9331218,77.6313301,591m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3bae157b9d1669b3:0xc2be9a63bb962b04!8m2!3d12.9331218!4d77.6313301!16s%2Fg%2F11ks0gbf1c" target="_blank" rel="noopener noreferrer">Open Google Maps ↗</a>
+            <a class="btn btn-ghost" href="https://www.instagram.com/GoodMove_Studios/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          </div>
+        </div>
+
+        <form class="trial-card" id="trial-form" novalidate>
+          <h3>Book a Trial or Workshop</h3>
+          <p style="margin:0 0 1.35rem; color:#45524b; font-size:0.94rem;">Sends directly to Good Move Studios on WhatsApp (+91 96112 43065).</p>
+          <div class="field">
+            <label for="g-name">Your name *</label>
+            <input type="text" id="g-name" name="name" autocomplete="name" required minlength="2">
+            <div class="err">Please enter your name.</div>
+          </div>
+          <div class="field">
+            <label for="g-prog">What are you interested in?</label>
+            <select id="g-prog" name="prog">
+              <option value="Semi-Classical 5-Week Course">Semi-Classical 5-Week Course</option>
+              <option value="Weekend Dance Workshop">Weekend Dance Workshop</option>
+              <option value="Wedding / Custom Choreography">Wedding / Custom Choreography</option>
+              <option value="Private Lesson / Studio Rental">Private Lesson / Studio Rental</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-dark-solid">Message Studio on WhatsApp →</button>
+          <p id="g-status" role="status" aria-live="polite" style="margin:0.65rem 0 0; font-size:0.86rem; color:#45524b;"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-flex">
+      <span class="mono">Good Move Studios · Koramangala 4th Block</span>
+      <span class="mono">Concept redesign · Real studio photos &amp; reviews</span>
+    </div>
+  </footer>
+
+  <script>
+    // Accessible Tabs
+    const tabs = [...document.querySelectorAll('[role="tab"]')];
+    const panels = [...document.querySelectorAll('[role="tabpanel"]')];
+    const activateTab = (tab) => {
+      tabs.forEach((t) => t.setAttribute('aria-selected', t === tab ? 'true' : 'false'));
+      panels.forEach((p) => { p.hidden = p.id !== tab.getAttribute('aria-controls'); });
+    };
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener('click', () => activateTab(tab));
+      tab.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') { tabs[(idx + 1) % tabs.length].focus(); activateTab(tabs[(idx + 1) % tabs.length]); }
+        if (e.key === 'ArrowLeft') { tabs[(idx - 1 + tabs.length) % tabs.length].focus(); activateTab(tabs[(idx - 1 + tabs.length) % tabs.length]); }
+      });
+    });
+
+    // Program preselect
+    const progSel = document.getElementById('g-prog');
+    document.querySelectorAll('[data-pick]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        progSel.value = btn.dataset.pick;
+        document.getElementById('book').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        document.getElementById('g-name').focus({ preventScroll: true });
+      });
+    });
+
+    // WhatsApp inquiry
+    const form = document.getElementById('trial-form');
+    const nameEl = document.getElementById('g-name');
+    const st = document.getElementById('g-status');
+    nameEl.addEventListener('blur', () => {
+      if (!CSS.supports('selector(:user-invalid)')) nameEl.classList.toggle('user-invalid-fallback', !nameEl.validity.valid);
+      nameEl.setAttribute('aria-invalid', nameEl.validity.valid ? 'false' : 'true');
+    });
+    nameEl.addEventListener('input', () => {
+      if (nameEl.validity.valid) { nameEl.classList.remove('user-invalid-fallback'); nameEl.setAttribute('aria-invalid', 'false'); }
+    });
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!nameEl.validity.valid) {
+        nameEl.classList.add('user-invalid-fallback');
+        nameEl.setAttribute('aria-invalid', 'true');
+        nameEl.focus();
+        st.textContent = 'Please add your name first.';
+        return;
+      }
+      const msg = `Hi Good Move Studios! I'm ${nameEl.value.trim()}. I'd love details about *${progSel.value}* in Koramangala.`;
+      st.textContent = 'Opening WhatsApp...';
+      window.open(`https://wa.me/919611243065?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>

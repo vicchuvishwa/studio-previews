@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RARE Unisex Salon — 24th Main, HSR Layout, Bengaluru</title>
+  <meta name="description" content="4.9-star (250 reviews) luxury unisex hair, nails & spa studio at JV Arcade, 24th Main Rd, Sector 2, HSR Layout, Bengaluru. Book directly on WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Inter:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    /* Minimalist beauty-house palette sampled straight from RARE's physical salon at JV Arcade:
+       glossy black fascia, architectural white walls, warm speckled granite stone floor. */
+    :root {
+      --white: #fafafa;
+      --stone-bg: #f1eee9;
+      --obsidian: #0e0f10;
+      --charcoal: #191a1c;
+      --taupe: #9e8f7b;
+      --granite: #66615a;
+      --line: rgba(14, 15, 16, 0.12);
+      --line-dark: rgba(250, 250, 250, 0.16);
+      --danger: #b42318;
+      --font-serif: 'Bodoni Moda', Georgia, serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-kn: 'Noto Sans Kannada', sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 74px; }
+
+    body {
+      margin: 0;
+      background: var(--white);
+      color: var(--obsidian);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.55;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--obsidian); outline-offset: 3px; }
+
+    .wrap {
+      width: min(100% - 2rem, 1260px);
+      margin-inline: auto;
+    }
+
+    .label-xs {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    /* Ultra-minimal floating glass header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(250, 250, 250, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding-block: 0.85rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 0.6rem;
+      text-decoration: none;
+    }
+
+    .brand-word {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      line-height: 1;
+    }
+
+    .brand-sub {
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--granite);
+    }
+
+    .nav-links {
+      display: none;
+      gap: 1.75rem;
+      font-size: 0.86rem;
+      color: var(--granite);
+    }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { color: var(--obsidian); }
+    @media (min-width: 820px) { .nav-links { display: flex; } }
+
+    .nav-book {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 40px;
+      padding: 0.5rem 1.2rem;
+      background: var(--obsidian);
+      color: var(--white);
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    /* Full-bleed daylight architectural hero */
+    .hero {
+      position: relative;
+      min-block-size: min(90svh, 760px);
+      display: grid;
+      align-items: end;
+      background: var(--obsidian);
+      overflow: hidden;
+    }
+
+    .hero-photo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 52%;
+      filter: contrast(1.04);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(14, 15, 16, 0.28) 0%, rgba(14, 15, 16, 0.42) 48%, rgba(14, 15, 16, 0.94) 100%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      color: var(--white);
+      padding-block: 3rem clamp(2.25rem, 5vw, 3.75rem);
+      display: grid;
+      gap: 1.5rem;
+      align-items: end;
+    }
+
+    @media (min-width: 880px) {
+      .hero-content {
+        grid-template-columns: 1.2fr 0.8fr;
+      }
+    }
+
+    .kn {
+      font-family: var(--font-kn);
+      font-size: 0.92rem;
+      color: rgba(250, 250, 250, 0.85);
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: clamp(3.3rem, 9.5vw, 7.6rem);
+      line-height: 0.9;
+      letter-spacing: 0.04em;
+    }
+
+    .hero h1 em {
+      display: block;
+      font-style: italic;
+      font-size: 0.42em;
+      letter-spacing: 0.02em;
+      margin-top: 0.35rem;
+      color: #e9e2d8;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .hero-meta p {
+      margin: 0;
+      color: rgba(250, 250, 250, 0.9);
+      max-width: 44ch;
+      font-size: 1rem;
+    }
+
+    .btn-row { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-block-size: 48px;
+      padding: 0.7rem 1.45rem;
+      font: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-white { background: var(--white); color: var(--obsidian); }
+    .btn-white:hover { background: #e8e2d8; }
+    .btn-clear { border-color: rgba(250, 250, 250, 0.55); color: var(--white); background: rgba(14, 15, 16, 0.35); }
+    .btn-clear:hover { background: var(--white); color: var(--obsidian); }
+
+    /* Rating Bar */
+    .trust-row {
+      background: var(--obsidian);
+      color: var(--white);
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @media (min-width: 780px) { .trust-grid { grid-template-columns: repeat(4, 1fr); } }
+
+    .trust-item {
+      padding: 1.35rem 1rem;
+      border-right: 1px solid var(--line-dark);
+      border-bottom: 1px solid var(--line-dark);
+    }
+    .trust-item strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.9rem;
+      font-weight: 400;
+      line-height: 1;
+    }
+    .trust-item span {
+      display: block;
+      margin-top: 0.3rem;
+      font-size: 0.8rem;
+      color: rgba(250, 250, 250, 0.7);
+    }
+
+    /* 3-Frame Space Gallery using REAL RARE photos */
+    .section {
+      padding-block: clamp(3.5rem, 6vw, 5.5rem);
+    }
+
+    .section-stone { background: var(--stone-bg); }
+
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .sec-head h2 {
+      margin: 0.45rem 0 0;
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: clamp(2.1rem, 1.4rem + 2.6vw, 3.5rem);
+      line-height: 1.02;
+      letter-spacing: -0.01em;
+    }
+
+    .sec-head p {
+      margin: 0;
+      max-width: 42ch;
+      color: var(--granite);
+      font-size: 0.95rem;
+    }
+
+    .gallery-3 {
+      display: grid;
+      gap: 1.25rem;
+    }
+    @media (min-width: 820px) {
+      .gallery-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .gal-card {
+      margin: 0;
+      background: var(--white);
+      border: 1px solid var(--line);
+    }
+
+    .gal-card img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+
+    .gal-card.facade img { object-position: 60% 54%; }
+    .gal-card.chairs img { object-position: center 48%; }
+    .gal-card.spa img { object-position: center 45%; }
+
+    .gal-cap {
+      padding: 0.95rem 1.1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .gal-cap strong { font-size: 0.92rem; }
+    .gal-cap span { font-size: 0.78rem; color: var(--granite); }
+
+    /* Window-Banner Offers + Services Grid */
+    .offers-split {
+      display: grid;
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    @media (min-width: 780px) { .offers-split { grid-template-columns: 1fr 1fr; } }
+
+    .offer-tile {
+      background: var(--obsidian);
+      color: var(--white);
+      padding: 1.85rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+    }
+
+    .offer-tile h3 {
+      margin: 0.4rem 0 0.25rem;
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 1.65rem;
+      line-height: 1.1;
+    }
+
+    .offer-tile p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: rgba(250, 250, 250, 0.72);
+    }
+
+    .offer-price {
+      font-family: var(--font-serif);
+      font-size: 2.25rem;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .services-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      border-top: 1px solid var(--obsidian);
+      border-left: 1px solid var(--line);
+    }
+
+    .svc-box {
+      padding: 1.5rem;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+      background: var(--white);
+    }
+
+    .svc-box h3 { margin: 0.45rem 0 0.35rem; font-size: 1.08rem; }
+    .svc-box p { margin: 0; font-size: 0.9rem; color: var(--granite); }
+
+    .svc-link {
+      align-self: flex-start;
+      background: none;
+      border: 0;
+      border-bottom: 1px solid var(--obsidian);
+      padding: 0.2rem 0;
+      font: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    /* Specialists Spotlight (Real Team Names from Google Reviews!) */
+    .specialists-grid {
+      display: grid;
+      gap: 1.5rem;
+    }
+    @media (min-width: 780px) { .specialists-grid { grid-template-columns: 1fr 1fr; } }
+
+    .spec-card {
+      padding: 2rem;
+      background: var(--white);
+      border: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .spec-card h3 {
+      margin: 0.35rem 0 0.5rem;
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 400;
+      line-height: 1.05;
+    }
+
+    .spec-card p { margin: 0; color: var(--granite); font-size: 0.96rem; }
+
+    /* Verbatim Client Stories */
+    .reviews-grid {
+      display: grid;
+      gap: 1.25rem;
+    }
+    @media (min-width: 820px) { .reviews-grid { grid-template-columns: repeat(3, 1fr); } }
+
+    .rev-card {
+      padding: 1.65rem;
+      border-top: 1.5px solid var(--obsidian);
+      background: var(--stone-bg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.2rem;
+    }
+
+    .rev-card.span-2 { background: var(--white); border: 1px solid var(--line); border-top: 2px solid var(--obsidian); }
+    @media (min-width: 820px) { .rev-card.span-2 { grid-column: span 2; } }
+
+    .rev-card blockquote {
+      margin: 0.65rem 0 0;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      line-height: 1.42;
+    }
+
+    .rev-card.span-2 blockquote { font-size: 1.32rem; }
+
+    .rev-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.84rem;
+      color: var(--granite);
+    }
+    .rev-foot strong { color: var(--obsidian); }
+
+    /* Dark Obsidian Booking Band */
+    .book-band {
+      background: var(--obsidian);
+      color: var(--white);
+      padding-block: clamp(3.5rem, 6vw, 5.5rem);
+    }
+
+    .book-grid {
+      display: grid;
+      gap: 2.5rem;
+    }
+    @media (min-width: 880px) {
+      .book-grid { grid-template-columns: 0.92fr 1.08fr; align-items: start; }
+    }
+
+    .book-info dl { margin: 1.5rem 0; display: grid; gap: 1.1rem; }
+    .book-info dt { color: var(--taupe); }
+    .book-info dd { margin: 0.2rem 0 0; font-size: 0.98rem; }
+
+    .book-form {
+      background: var(--charcoal);
+      border: 1px solid var(--line-dark);
+      padding: clamp(1.5rem, 3vw, 2.25rem);
+    }
+
+    .book-form h3 {
+      margin: 0 0 0.35rem;
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 400;
+    }
+
+    .field { margin-bottom: 1.15rem; }
+    .field label { display: block; margin-bottom: 0.35rem; color: rgba(250, 250, 250, 0.78); }
+    .field input,
+    .field select {
+      width: 100%;
+      font: inherit;
+      font-size: max(1rem, 1em);
+      min-block-size: 48px;
+      padding: 0.65rem 0.85rem;
+      background: var(--obsidian);
+      color: var(--white);
+      border: 1px solid rgba(250, 250, 250, 0.28);
+    }
+    .field input:focus-visible,
+    .field select:focus-visible { outline: 2px solid var(--white); outline-offset: 2px; }
+    .field input:user-invalid,
+    .field input.user-invalid-fallback { border-color: #ff7b7b; }
+    .err { display: none; font-size: 0.84rem; color: #ff9c9c; margin-top: 0.25rem; }
+    .field input:user-invalid + .err,
+    .field input.user-invalid-fallback + .err { display: block; }
+
+    footer {
+      background: var(--obsidian);
+      color: rgba(250, 250, 250, 0.65);
+      border-top: 1px solid var(--line-dark);
+      padding-block: 1.5rem 2rem;
+      font-size: 0.82rem;
+    }
+
+    .foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; }
+
+    @media (max-width: 520px) {
+      .brand-sub { display: none; }
+      .offer-tile { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-row">
+      <a class="brand" href="#top">
+        <span class="brand-word">RARE</span>
+        <span class="brand-sub">Unisex Salon · HSR</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#space">The Space</a>
+        <a href="#services">Services</a>
+        <a href="#team">Specialists</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+      <a class="nav-book" href="#book">Book Slot</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-photo" src="assets/hero-interior.jpg" alt="Spacious sunlit interior of RARE Unisex Salon at JV Arcade, HSR Layout">
+      <div class="wrap hero-content">
+        <div>
+          <span class="kn">ರೇರ್ ಯುನಿಸೆಕ್ಸ್ ಸಲೂನ್ · JV Arcade, 24th Main</span>
+          <h1>RARE<em>Unisex Salon · HSR Layout</em></h1>
+        </div>
+        <div class="hero-meta">
+          <p>
+            Modern hair, custom gel nails, bridal prep &amp; spa grooming overlooking tree-lined 24th Main Road. Rated <strong>4.9 ★</strong> with 239 five-star Google reviews.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-white" href="#book">Book on WhatsApp</a>
+            <a class="btn btn-clear" href="tel:+919686659488">Call 096866 59488</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-row" aria-label="Salon highlights">
+      <div class="wrap trust-grid">
+        <div class="trust-item"><strong>4.9 ★</strong><span>250 Google reviews</span></div>
+        <div class="trust-item"><strong>239</strong><span>5-star experiences</span></div>
+        <div class="trust-item"><strong>9–9</strong><span>Open every day (Mon–Sun)</span></div>
+        <div class="trust-item"><strong>24th Main</strong><span>Near Maramma Temple, HSR</span></div>
+      </div>
+    </section>
+
+    <!-- Real Space Gallery -->
+    <section class="section" id="space">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="label-xs" style="color:var(--granite);">01 / The Space</span>
+            <h2>Clean, spacious &amp; sunlit.</h2>
+          </div>
+          <p>Real photos from JV Arcade, Sector 2 — tall mirrored stations, reclining window chairs, and a dedicated pedicure spa lounge.</p>
+        </div>
+        <div class="gallery-3">
+          <figure class="gal-card facade">
+            <img src="assets/storefront.jpg" alt="RARE Unisex Salon storefront signboard at JV Arcade, HSR Layout">
+            <figcaption class="gal-cap"><strong>JV Arcade Facade</strong><span>Sector 2, HSR</span></figcaption>
+          </figure>
+          <figure class="gal-card chairs">
+            <img src="assets/window-chairs.jpg" alt="Window-side black and chrome styling chairs at RARE Unisex Salon">
+            <figcaption class="gal-cap"><strong>Styling &amp; Grooming</strong><span>24th Main View</span></figcaption>
+          </figure>
+          <figure class="gal-card spa">
+            <img src="assets/pedicure-spa.jpg" alt="Quilted black leather pedicure spa lounge chairs at RARE Unisex Salon">
+            <figcaption class="gal-cap"><strong>Pedicure Spa Lounge</strong><span>Private Comfort</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Window-Banner Offers + Services -->
+    <section class="section section-stone" id="services">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="label-xs" style="color:var(--granite);">02 / Menu &amp; Combos</span>
+            <h2>Hair, nails &amp; occasion care.</h2>
+          </div>
+          <p>Featured combos shown on the salon's storefront banner — tap any service below to request your exact quote and slot on WhatsApp.</p>
+        </div>
+
+        <div class="offers-split">
+          <div class="offer-tile">
+            <div>
+              <span class="label-xs" style="color:#d4c8b6;">Storefront Offer · Ladies</span>
+              <h3>Complete Hair Combo</h3>
+              <p>Hair Cut · Hair Wash · Blow Dry · Eyebrows</p>
+            </div>
+            <span class="offer-price">₹499</span>
+          </div>
+          <div class="offer-tile">
+            <div>
+              <span class="label-xs" style="color:#d4c8b6;">Storefront Offer · Skin</span>
+              <h3>Gold Facial &amp; De-Tan</h3>
+              <p>Radiance facial session with targeted de-tan care</p>
+            </div>
+            <span class="offer-price">₹999</span>
+          </div>
+        </div>
+
+        <div class="services-4">
+          <article class="svc-box">
+            <div>
+              <span class="label-xs" style="color:var(--granite);">Hair</span>
+              <h3>Cuts, Styling &amp; Beard</h3>
+              <p>Style consultations, women's layered cuts, men's fades, and clean beard trims.</p>
+            </div>
+            <button type="button" class="svc-link" data-svc="Haircut / Style Consultation">Request Slot →</button>
+          </article>
+          <article class="svc-box">
+            <div>
+              <span class="label-xs" style="color:var(--granite);">Nails</span>
+              <h3>Gel &amp; Cat-Eye Extensions</h3>
+              <p>Custom-mixed shades matched to your skin tone, bridal sets, and meticulous gel finishing.</p>
+            </div>
+            <button type="button" class="svc-link" data-svc="Gel Nails / Cat-Eye Extensions" data-spec="Ms. Deepa (Nails)">Book w/ Deepa →</button>
+          </article>
+          <article class="svc-box">
+            <div>
+              <span class="label-xs" style="color:var(--granite);">Care</span>
+              <h3>Hair Spa &amp; Treatments</h3>
+              <p>Restorative hair treatments, deep conditioning spas, and relaxing head massages.</p>
+            </div>
+            <button type="button" class="svc-link" data-svc="Hair Spa / Treatment" data-spec="Ajay / Aditya (Hair Treatments)">Book Hair Care →</button>
+          </article>
+          <article class="svc-box">
+            <div>
+              <span class="label-xs" style="color:var(--granite);">Lounge</span>
+              <h3>Pedicure, Brows &amp; Prep</h3>
+              <p>Spa pedicures, monthly eyebrow shaping, and group wedding-ready appointments.</p>
+            </div>
+            <button type="button" class="svc-link" data-svc="Pedicure Spa / Bridal Prep">Request Slot →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Specialists praised in Google reviews -->
+    <section class="section" id="team">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="label-xs" style="color:var(--granite);">03 / Specialists</span>
+            <h2>Requested by name.</h2>
+          </div>
+          <p>Team members consistently praised in recent HSR Layout client reviews.</p>
+        </div>
+        <div class="specialists-grid">
+          <article class="spec-card">
+            <div>
+              <span class="label-xs" style="color:var(--granite);">Nail Artistry</span>
+              <h3>Ms. Deepa</h3>
+              <p>Known for meticulous gel nails, cat-eye extensions, and custom-mixing multiple shades to match your skin tone — even staying past 11 PM for a last-minute wedding emergency.</p>
+            </div>
+            <button type="button" class="svc-link" data-svc="Gel Nails / Cat-Eye Extensions" data-spec="Ms. Deepa (Nails)">Book with Ms. Deepa →</button>
+          </article>
+          <article class="spec-card">
+            <div>
+              <span class="label-xs" style="color:var(--granite);">Hair Treatments &amp; Care</span>
+              <h3>Ajay &amp; Aditya</h3>
+              <p>Trusted by multi-year regulars for sincere, sustainable hair treatments, thoughtful consultations, and consistent styling quality.</p>
+            </div>
+            <button type="button" class="svc-link" data-svc="Hair Spa / Treatment" data-spec="Ajay / Aditya (Hair Treatments)">Book with Ajay / Aditya →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Verbatim Google Maps Reviews -->
+    <section class="section section-stone" id="reviews" style="background:var(--white); border-top:1px solid var(--line);">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="label-xs" style="color:var(--granite);">04 / Google Reviews · 4.9 ★ (250)</span>
+            <h2>Real stories from HSR.</h2>
+          </div>
+          <p>239 five-star reviews — unedited excerpts pulled straight from Google Maps.</p>
+        </div>
+        <div class="reviews-grid">
+          <article class="rev-card span-2">
+            <div>
+              <span class="label-xs" style="color:var(--granite);">Wedding Nails &amp; Hair Spa · a month ago</span>
+              <blockquote>“It was my brother's wedding, and when my booked nail artist didn't show up, I was panicking. We walked into Rare Salon around 5 PM for mine and my sister's nails, and Deepa stayed till after 11 PM to make sure everything was perfect. I even got a hair spa done, and it was a wonderful experience.”</blockquote>
+            </div>
+            <div class="rev-foot"><strong>Praveena Sreekumar</strong><span>★★★★★ Google Review</span></div>
+          </article>
+
+          <article class="rev-card">
+            <div>
+              <span class="label-xs" style="color:var(--granite);">Custom Gel Nails · a month ago</span>
+              <blockquote>“Deepa did an absolute phenomenal job with my gel nails! I can be quite picky, and she was so patient — even custom-mixing multiple colours to find the exact right shade to complement my skin tone.”</blockquote>
+            </div>
+            <div class="rev-foot"><strong>Ashwini</strong><span>★★★★★</span></div>
+          </article>
+
+          <article class="rev-card">
+            <div>
+              <span class="label-xs" style="color:var(--granite);">Nails &amp; Haircut · 2 months ago</span>
+              <blockquote>“Got my cat eye nails done and I absolutely love how they turned out! Loved my haircut too, I also get my eyebrows done here every month.”</blockquote>
+            </div>
+            <div class="rev-foot"><strong>keerthi goud</strong><span>★★★★★</span></div>
+          </article>
+
+          <article class="rev-card">
+            <div>
+              <span class="label-xs" style="color:var(--granite);">Multi-Year Regular · 2 months ago</span>
+              <blockquote>“My mom and I have been a customer at this salon for the past several years due to the quality of work. Ajay along with Aditya do a splendid job on my hair treatments.”</blockquote>
+            </div>
+            <div class="rev-foot"><strong>Shradha Ck</strong><span>★★★★★</span></div>
+          </article>
+
+          <article class="rev-card">
+            <div>
+              <span class="label-xs" style="color:var(--granite);">Ambience &amp; Care · 2 months ago</span>
+              <blockquote>“The salon was clean, elegant, and had such a lovely ambience. The service quality was excellent, and I was genuinely impressed with the attention to detail.”</blockquote>
+            </div>
+            <div class="rev-foot"><strong>Pallavi .s</strong><span>★★★★★</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Obsidian WhatsApp Booking Band -->
+    <section class="book-band" id="book">
+      <div class="wrap book-grid">
+        <div class="book-info">
+          <span class="label-xs" style="color:var(--taupe);">05 / Visit &amp; Hours</span>
+          <h2 style="margin:0.45rem 0 0; font-family:var(--font-serif); font-weight:400; font-size:clamp(2rem, 1.3rem + 2.2vw, 3rem); line-height:1.05;">JV Arcade, 24th Main, HSR Sector 2.</h2>
+          <dl>
+            <div>
+              <dt class="label-xs">Address</dt>
+              <dd>No. 1176, J.V. Arcade, 24th Main Road, near Maramma Temple, Sector 2, Parangipalya, HSR Layout, Bengaluru 560102</dd>
+            </div>
+            <div>
+              <dt class="label-xs">Hours</dt>
+              <dd>Monday – Sunday: 9:00 AM – 9:00 PM</dd>
+            </div>
+            <div>
+              <dt class="label-xs">Phone / WhatsApp</dt>
+              <dd><a href="tel:+919686659488">+91 96866 59488</a></dd>
+            </div>
+          </dl>
+          <a class="btn btn-clear" href="https://www.google.com/maps/place/RARE+UNISEX+SALON/@12.9069551,77.6139699,14326m/data=!3m1!1e3!4m12!1m2!2m1!1sluxury+unisex+salon+HSR+Layout+Bengaluru!3m8!1s0x3bae1585ccabf5cf:0xbdf7ffd8c59a6a7f!8m2!3d12.9069551!4d77.6489888!9m1!1b1!16s%2Fg%2F11vzb4rxpf" target="_blank" rel="noopener noreferrer">Open Google Maps ↗</a>
+        </div>
+
+        <form class="book-form" id="rare-form" novalidate>
+          <h3>Reserve your chair.</h3>
+          <p style="margin:0 0 1.35rem; color:rgba(250,250,250,0.72); font-size:0.92rem;">Instant WhatsApp booking straight to +91 96866 59488.</p>
+
+          <div class="field">
+            <label for="r-name" class="label-xs">Your Name *</label>
+            <input type="text" id="r-name" name="name" autocomplete="name" required minlength="2">
+            <div class="err">Please enter your name.</div>
+          </div>
+
+          <div class="field">
+            <label for="r-svc" class="label-xs">Service</label>
+            <select id="r-svc" name="service">
+              <option value="Ladies Complete Hair Combo (₹499)">Ladies Complete Hair Combo — ₹499</option>
+              <option value="Gold Facial & De-Tan (₹999)">Gold Facial &amp; De-Tan — ₹999</option>
+              <option value="Haircut / Style Consultation">Haircut / Style Consultation</option>
+              <option value="Gel Nails / Cat-Eye Extensions">Gel Nails / Cat-Eye Extensions</option>
+              <option value="Hair Spa / Treatment">Hair Spa / Treatment</option>
+              <option value="Pedicure Spa / Bridal Prep">Pedicure Spa / Bridal Prep</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="r-spec" class="label-xs">Preferred Specialist</label>
+            <select id="r-spec" name="specialist">
+              <option value="First available">First available</option>
+              <option value="Ms. Deepa (Nails)">Ms. Deepa (Nails)</option>
+              <option value="Ajay / Aditya (Hair Treatments)">Ajay / Aditya (Hair Treatments)</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-white" style="width:100%;">Confirm via WhatsApp →</button>
+          <p id="r-status" role="status" aria-live="polite" style="margin:0.75rem 0 0; font-size:0.86rem; color:rgba(250,250,250,0.72);"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-row">
+      <span class="label-xs">RARE Unisex Salon · HSR Layout Sector 2</span>
+      <span class="label-xs">Concept preview · Real salon photos &amp; Google reviews</span>
+    </div>
+  </footer>
+
+  <script>
+    const svcEl = document.getElementById('r-svc');
+    const specEl = document.getElementById('r-spec');
+    document.querySelectorAll('[data-svc]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        svcEl.value = btn.dataset.svc;
+        if (btn.dataset.spec) specEl.value = btn.dataset.spec;
+        document.getElementById('book').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        document.getElementById('r-name').focus({ preventScroll: true });
+      });
+    });
+
+    const form = document.getElementById('rare-form');
+    const nameIn = document.getElementById('r-name');
+    const st = document.getElementById('r-status');
+    nameIn.addEventListener('blur', () => {
+      if (!CSS.supports('selector(:user-invalid)')) nameIn.classList.toggle('user-invalid-fallback', !nameIn.validity.valid);
+      nameIn.setAttribute('aria-invalid', nameIn.validity.valid ? 'false' : 'true');
+    });
+    nameIn.addEventListener('input', () => {
+      if (nameIn.validity.valid) { nameIn.classList.remove('user-invalid-fallback'); nameIn.setAttribute('aria-invalid', 'false'); }
+    });
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!nameIn.validity.valid) {
+        nameIn.classList.add('user-invalid-fallback');
+        nameIn.setAttribute('aria-invalid', 'true');
+        nameIn.focus();
+        st.textContent = 'Please add your name first.';
+        return;
+      }
+      const msg = `Hi RARE Unisex Salon! I'm ${nameIn.value.trim()}. I'd like to book *${svcEl.value}* (Preferred: ${specEl.value}).`;
+      st.textContent = 'Opening WhatsApp...';
+      window.open(`https://wa.me/919686659488?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>
